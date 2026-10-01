@@ -1,6 +1,6 @@
 {
-  "run_timestamp": "2026-09-01T13:18:51.235734+00:00",
-  "week_label": "2026-W36",
+  "run_timestamp": "2026-10-01T15:15:01.544557+00:00",
+  "week_label": "2026-W40",
   "model": "claude-sonnet-4-5",
   "leaders": {
     "starmer": {
@@ -16,13 +16,13 @@
       "far_right_party": "Reform UK",
       "tenure": {
         "took_office": "2024-07-05",
-        "days_in_office": 788,
-        "years_in_office": 2.16
+        "days_in_office": 818,
+        "years_in_office": 2.24
       },
       "macro": {
-        "gdp_growth_yoy_pct": null,
-        "gdp_growth_prev_year_pct": null,
-        "gdp_growth_data_year": null,
+        "gdp_growth_yoy_pct": 1.39,
+        "gdp_growth_data_year": 2025,
+        "gdp_growth_prev_year_pct": 1.08,
         "inflation_yoy_pct": 3.88,
         "inflation_data_year": 2025,
         "inflation_prev_year_pct": 3.27,
@@ -30,25 +30,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 115,
-        "doom_score": 55,
+        "angle": 112,
+        "doom_score": 70,
         "phase": 2,
-        "coalition_pct_now": 26.0,
+        "coalition_pct_now": 26.7,
         "coalition_pct_last_election": 33.7,
-        "far_right_pct_now": 24.3,
+        "far_right_pct_now": 25.0,
         "far_right_pct_last_election": 14.3,
         "last_election_year": 2024,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": 99.62,
+        "cci_now": 100.4,
         "cci_year_ago": 98.93,
         "cci_source": "OECD CCI",
-        "analysis": "Starmer resigned after internal rebellion; Andy Burnham took over as PM in late July 2026. Labour has regained narrow polling lead over Reform UK for first time in over a year, but remains 7.7 points below 2024 election result. Reform consolidated from 14% to 24% during Starmer's troubled tenure. Burnham's honeymoon providing temporary stabilization.",
+        "analysis": "Reform UK has surged to 25% from 14% at election, now leading or tied with Labour's collapsed 27%. Catastrophic 2026 local elections saw Labour lose 1,498 councillors, triggering leadership crisis. Starmer deeply unpopular as Farage polls ahead for first time, with Reform competitive across all regions and age groups.",
         "sources": [
+          "https://yougov.com/en-gb/articles/55640-voting-intention-27-28-september-2026-ref-25-lab-24-con-19-ld-12-grn-11",
           "https://www.pollcheck.co.uk/gb-polls",
-          "https://www.pbs.org/newshour/tag/keir-starmer",
-          "https://statista.com/statistics/623579/consumer-confidence-in-the-uk",
-          "https://www.bloomberg.com/news/articles/2026-08-04/labour-leads-reform-in-uk-poll-in-latest-sign-of-burnham-boost"
+          "https://en.wikipedia.org/wiki/2026_United_Kingdom_local_elections",
+          "https://www.bizstats-dashboard.com/en/macro/ranking/consumer_confidence/"
         ]
       }
     },
@@ -66,8 +66,8 @@
       "far_right_party": "AfD",
       "tenure": {
         "took_office": "2025-05-06",
-        "days_in_office": 483,
-        "years_in_office": 1.32
+        "days_in_office": 513,
+        "years_in_office": 1.4
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.24,
@@ -80,25 +80,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 125,
+        "angle": 135,
         "doom_score": 72,
         "phase": 2,
-        "coalition_pct_now": 33.2,
+        "coalition_pct_now": 33.0,
         "coalition_pct_last_election": 44.9,
-        "far_right_pct_now": 28.0,
+        "far_right_pct_now": 28.1,
         "far_right_pct_last_election": 20.8,
         "last_election_year": 2025,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": 99.22,
-        "cci_year_ago": 99.53,
-        "cci_source": "OECD CCI",
-        "analysis": "Merz's grand coalition has collapsed in polls, falling to just 32% combined while AfD surges to 28% and leads nationally. With only 28% of Germans satisfied with his government and critical state elections in Saxony-Anhalt imminent where AfD may win outright, the chancellor faces severe erosion just 16 months into office.",
+        "cci_now": -26.6,
+        "cci_year_ago": -23.6,
+        "cci_source": "GfK Consumer Climate",
+        "analysis": "Merz faces existential crisis after CDU's worst-ever state result in Mecklenburg-Vorpommern, falling below 5% threshold while AfD surged to 38%. Coalition polling has collapsed from 45% at election to 33%, with AfD now leading nationally at 28%. Consumer confidence deteriorating amid Iran conflict-driven energy price surge.",
         "sources": [
           "https://politpro.eu/en/germany",
-          "https://www.document.news/news/2026/08/afd-gives-cdu-csu-another-cold-shower",
-          "https://www.euronews.com/2025/08/10/why-friedrich-merz-cannot-fully-celebrate-his-first-100-days-as-german-chancellor",
-          "https://www.bloomberg.com/news/articles/2026-08-30/merz-says-far-right-win-in-german-state-would-put-off-investors"
+          "https://en.wikipedia.org/wiki/2025_German_federal_election",
+          "https://www.bloomberg.com/news/articles/2026-09-21/merz-fights-for-survival-after-record-german-election-defeat",
+          "https://www.investing.com/news/economic-indicators/german-consumer-confidence-slumps-asenergy-costs-bite-4916659"
         ]
       }
     },
@@ -113,8 +113,8 @@
       "far_right_party": "National Rally",
       "tenure": {
         "took_office": "2017-05-14",
-        "days_in_office": 3397,
-        "years_in_office": 9.3
+        "days_in_office": 3427,
+        "years_in_office": 9.38
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.84,
@@ -127,25 +127,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 132,
-        "doom_score": 72,
+        "angle": 135,
+        "doom_score": 75,
         "phase": 2,
         "coalition_pct_now": null,
         "coalition_pct_last_election": null,
         "far_right_pct_now": null,
         "far_right_pct_last_election": null,
         "last_election_year": null,
-        "approval_now": 19.0,
-        "approval_at_inauguration": 62.0,
-        "cci_now": 86.0,
-        "cci_year_ago": 97.7,
-        "cci_source": "INSEE France (OECD-harmonized)",
-        "analysis": "Macron faces acute crisis as Le Pen commands 35% for 2027 election while his approval collapsed to 19%. Prime Minister Bayrou faces likely-fatal confidence vote September 8th. Election season erupted with bitter debates among seven presidential candidates at August business conference, signaling centrist collapse amid far-right surge.",
+        "approval_now": 18.0,
+        "approval_at_inauguration": 66.0,
+        "cci_now": 96.5,
+        "cci_year_ago": 96.99,
+        "cci_source": "OECD CCI",
+        "analysis": "Macron's approval collapsed to historic 18% as RN surges to 35% in polls and quadruples Senate presence. Fuel price protests, 3% inflation, and political instability dominate. His controversial Saudi Arabia military deployment faces backlash ahead of 2027 elections where Le Pen leads by double digits.",
         "sources": [
-          "https://www.breitbart.com/europe/2026/08/30/marine-le-pen-holds-commanding-lead-in-french-presidential-election-to-replace-macron/",
-          "https://www.fx.co/en/forex-news/3113995",
-          "https://www.yahoo.com/news/articles/french-pm-faces-backlash-over-155101037.html",
-          "https://www.bloomberg.com/news/newsletters/2026-08-28/election-fever-starts-to-take-hold-in-france-as-debt-woes-loom"
+          "https://www.newsmax.com/world/globaltalk/france-president-emmanuel-macron/2026/09/30/id/1271206/",
+          "https://politpro.eu/en/france",
+          "https://www.euronews.com/2026/09/28/french-senate-election-national-rally-secures-group-france-unbowed-wins-first-seat",
+          "https://www.thenationalnews.com/news/2026/09/30/macron-faces-pushback-over-plan-to-send-soldiers-and-defence-systems-to-saudi-arabia/"
         ]
       }
     },
@@ -163,39 +163,39 @@
       "far_right_party": "Vox",
       "tenure": {
         "took_office": "2018-06-02",
-        "days_in_office": 3013,
-        "years_in_office": 8.25
+        "days_in_office": 3043,
+        "years_in_office": 8.33
       },
       "macro": {
-        "gdp_growth_yoy_pct": null,
-        "gdp_growth_prev_year_pct": null,
-        "gdp_growth_data_year": null,
-        "inflation_yoy_pct": null,
-        "inflation_prev_year_pct": null,
-        "inflation_data_year": null,
+        "gdp_growth_yoy_pct": 2.82,
+        "gdp_growth_data_year": 2025,
+        "gdp_growth_prev_year_pct": 3.46,
+        "inflation_yoy_pct": 2.7,
+        "inflation_data_year": 2025,
+        "inflation_prev_year_pct": 2.75,
         "unemployment_pct": 10.38,
         "data_year": 2025
       },
       "classification": {
-        "angle": 125,
-        "doom_score": 72,
+        "angle": 105,
+        "doom_score": 55,
         "phase": 2,
-        "coalition_pct_now": 38.9,
+        "coalition_pct_now": 38.1,
         "coalition_pct_last_election": 44.0,
-        "far_right_pct_now": 17.4,
+        "far_right_pct_now": 18.2,
         "far_right_pct_last_election": 12.4,
         "last_election_year": 2023,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": 83.9,
-        "cci_year_ago": 82.0,
-        "cci_source": "CIS Spain",
-        "analysis": "Sánchez faces existential crisis after August Ceuta migration disaster saw 80,000 migrants enter from Morocco, provoking EU condemnation and Schengen suspension threats. Corruption scandals engulfing his family compound pressure. PP-Vox bloc commands 50% in polls versus government's 36%, projecting 190-seat majority. Coalition down 5 points since 2023 election while Vox surges.",
+        "cci_now": -5.3,
+        "cci_year_ago": -2.9,
+        "cci_source": "EU ESI",
+        "analysis": "Sánchez faces mounting pressure after mass protests erupted over the eviction of an 87-year-old woman, prompting emergency housing legislation. His minority coalition has dropped 6 points since 2023 while Vox surged nearly 6 points to 18%, consolidating as Spain's third force. Consumer confidence deteriorated year-over-year as housing affordability dominates headlines.",
         "sources": [
           "https://politpro.eu/en/spain",
-          "https://www.theolivepress.es/spain-news/2026/08/30/spain-politics-pedro-sanchez-government-ceuta-budget/",
-          "https://www.realinstitutoelcano.org/en/commentaries/spain-moves-to-the-right-following-four-regional-elections/",
-          "https://tradingeconomics.com/spain/consumer-confidence"
+          "https://ycharts.com/indicators/spain_consumer_confidence_indicator",
+          "https://www.theolivepress.es/spain-news/2026/09/28/spains-pm-sanchez-promises-new-housing-law-as-protestors-rally-in-madrid-against-eviction-of-87-year-old-woman/",
+          "https://aljazeera.com/news/2026/9/30/is-spains-anti-eviction-decree-a-fix-to-its-housing-crisis"
         ]
       }
     },
@@ -214,8 +214,8 @@
       "far_right_party": "Danish People's Party",
       "tenure": {
         "took_office": "2019-06-27",
-        "days_in_office": 2623,
-        "years_in_office": 7.18
+        "days_in_office": 2653,
+        "years_in_office": 7.26
       },
       "macro": {
         "gdp_growth_yoy_pct": 2.93,
@@ -228,25 +228,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 70,
+        "angle": 102,
         "doom_score": 65,
-        "phase": 1,
-        "coalition_pct_now": 37.0,
-        "coalition_pct_last_election": 50.1,
-        "far_right_pct_now": 12.2,
-        "far_right_pct_last_election": 2.6,
-        "last_election_year": 2022,
+        "phase": 2,
+        "coalition_pct_now": 37.6,
+        "coalition_pct_last_election": 50.12,
+        "far_right_pct_now": 20.6,
+        "far_right_pct_last_election": 7.46,
+        "last_election_year": 2026,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": -13.1,
-        "cci_year_ago": -13.5,
+        "cci_now": -13.7,
+        "cci_year_ago": -17.3,
         "cci_source": "Statistics Denmark",
-        "analysis": "Frederiksen leads caretaker government after March 2026 election delivered historic losses: Social Democrats won just 21.9%, lowest since 1903. Coalition lost parliamentary majority, falling from 50.1% to 39.6%. Danish People's Party surged but remains secondary opposition. Recent week saw Frederiksen addressing sexist social media commentary while managing EU Council Presidency priorities on energy and climate policy.",
+        "analysis": "Frederiksen's coalition collapsed from 50% to 38% in March 2026 elections. Danish People's Party surged to 14% in September polls, their highest since 2019. Coalition now governs as minority after months of negotiations. Frederiksen pledged on September 12 to stay and fight next election despite speculation about international posts.",
         "sources": [
           "https://en.wikipedia.org/wiki/2026_Danish_general_election",
           "https://politpro.eu/en/denmark",
-          "https://tradingeconomics.com/denmark/consumer-confidence",
-          "https://fortune.com/2026/08/25/mette-frederiksen-denmark-plastic-surgery-instagram/"
+          "https://www.thelocal.dk/20260921/denmarks-liberals-see-record-low-support-in-new-poll",
+          "https://www.nordiskpost.com/2026/09/18/mette-frederiksen-stay-next-election/"
         ]
       }
     },
@@ -263,8 +263,8 @@
       "far_right_party": "One Nation",
       "tenure": {
         "took_office": "2022-05-23",
-        "days_in_office": 1562,
-        "years_in_office": 4.28
+        "days_in_office": 1592,
+        "years_in_office": 4.36
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.35,
@@ -277,25 +277,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 105,
-        "doom_score": 65,
+        "angle": 135,
+        "doom_score": 72,
         "phase": 2,
         "coalition_pct_now": 27.0,
-        "coalition_pct_last_election": 34.7,
-        "far_right_pct_now": 27.0,
-        "far_right_pct_last_election": 6.2,
-        "last_election_year": 2025,
+        "coalition_pct_last_election": 32.6,
+        "far_right_pct_now": 26.0,
+        "far_right_pct_last_election": 5.0,
+        "last_election_year": 2022,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": -10.0,
-        "cci_year_ago": 4.0,
+        "cci_now": 98.65,
+        "cci_year_ago": 98.5,
         "cci_source": "OECD CCI",
-        "analysis": "Despite Labor's historic 2025 landslide victory with 94 seats, One Nation has surged from 6% to 27% primary support, recently overtaking Labor in some polls. The Coalition opposition Andrew Bragg faced backlash for suggesting low-income Australians accept substandard housing. Consumer confidence has deteriorated sharply. Labor maintains two-party preferred leads but faces unprecedented far-right momentum.",
+        "analysis": "One Nation surged from 5% to 26%, absorbing Barnaby Joyce and Rinehart funding, now neck-and-neck with Labor's 27%. Fourth interest rate hike this year pushed rates to 4.6%, inflation hit 4%, and NSW Premier Minns criticized federal spending. Far-right has overtaken Coalition as dominant opposition force.",
         "sources": [
-          "https://www.roymorgan.com/findings/10307-federal-voting-intention-august-10-2026",
-          "https://www.roymorgan.com/findings/10321-federal-voting-intention-august-24-2026",
-          "https://en.wikipedia.org/wiki/2025_Australian_federal_election",
-          "https://fred.stlouisfed.org/series/CSCICP02AUM460S"
+          "https://demosau.com/news/labor-records-highest-primary-vote-since-february/",
+          "https://www.roymorgan.com/findings/10363-federal-voting-intention-september-29-2026",
+          "https://en.wikipedia.org/wiki/One_Nation",
+          "https://www.abc.net.au/news/2026-10-01/interest-rate-rise-inflation-albanese-free-advice-minns/107207464"
         ]
       }
     },
@@ -313,8 +313,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2025-01-23",
-        "days_in_office": 586,
-        "years_in_office": 1.6
+        "days_in_office": 616,
+        "years_in_office": 1.69
       },
       "macro": {
         "gdp_growth_yoy_pct": 12.34,
@@ -327,25 +327,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 55,
-        "doom_score": 45,
+        "angle": 75,
+        "doom_score": 65,
         "phase": 1,
-        "coalition_pct_now": 36.0,
+        "coalition_pct_now": 35.0,
         "coalition_pct_last_election": 42.7,
         "far_right_pct_now": 0.0,
         "far_right_pct_last_election": 0.0,
         "last_election_year": 2024,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": 63.2,
-        "cci_year_ago": 74.9,
+        "cci_now": 61.1,
+        "cci_year_ago": 61.7,
         "cci_source": "Irish Credit Union Consumer Sentiment Index",
-        "analysis": "Martin's coalition has fallen to 36% from 42.7% at election amid fuel protests and cost-of-living pressures. Consumer confidence dropped sharply following Iran war energy price spike. Ireland assumed EU presidency in July, elevating Martin's profile. Uniquely, no far-right party threatens; Sinn Féin provides mainstream opposition. Governing competently but mid-term fatigue evident.",
+        "analysis": "Coalition polls at 35%, down 7.7 points from 2024 election result of 42.7%. Government disapproval hits 63% while Martin's satisfaction drops to 34%. Consumer confidence stagnates around 61, well below long-term average. Ireland holds EU presidency amid energy price concerns and cooling job growth. No far-right opposition exists.",
         "sources": [
-          "https://www.thejournal.ie/sinn-fein-and-fine-gael-level-in-latest-poll-as-fianna-fail-fall-to-two-year-low-7119741-Aug2026/",
-          "https://www.statista.com/statistics/1546035/irish-election-vote-share/",
-          "https://www.shelflife.ie/irish-consumer-confidence-remains-fragile/",
-          "https://en.wikipedia.org/wiki/2026_Irish_fuel_protests"
+          "https://www.irishtimes.com/politics/2026/09/24/poll-indicates-irish-political-landscape-continuing-to-fragment/",
+          "https://www.thejournal.ie/sunday-independent-ireland-thinks-poll-sinn-fein-7154202-Sep2026/",
+          "https://www.rte.ie/news/business/2026/0929/1593305-consumer-sentiment/",
+          "https://www.consilium.europa.eu/en/press/press-releases/2026/09/17/press-statement-by-president-costa-following-the-meeting-with-ireland-s-taoiseach-micheal-martin/"
         ]
       }
     },
@@ -365,8 +365,8 @@
       "far_right_party": "PVV",
       "tenure": {
         "took_office": "2026-02-23",
-        "days_in_office": 190,
-        "years_in_office": 0.52
+        "days_in_office": 220,
+        "years_in_office": 0.6
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.78,
@@ -379,25 +379,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 68,
-        "doom_score": 52,
+        "angle": 75,
+        "doom_score": 65,
         "phase": 1,
-        "coalition_pct_now": 36.2,
-        "coalition_pct_last_election": 54.8,
-        "far_right_pct_now": 13.5,
-        "far_right_pct_last_election": 16.8,
+        "coalition_pct_now": 33.1,
+        "coalition_pct_last_election": 44.0,
+        "far_right_pct_now": 11.9,
+        "far_right_pct_last_election": 16.7,
         "last_election_year": 2025,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": -34.0,
-        "cci_year_ago": -9.8,
-        "cci_source": "CBS Netherlands",
-        "analysis": "Jetten's minority coalition faces severe headwinds six months in. Consumer confidence plummeted sharply in spring 2026, with most voters expecting government collapse. Coalition polling has dropped 18 points since the October election. However, The Hague announced major NATO defense commitments in Ankara, and the far-right PVV remains fragmented and contained below 15% after the Schoof experiment failed.",
+        "cci_now": 98.7,
+        "cci_year_ago": 99.4,
+        "cci_source": "OECD CCI",
+        "analysis": "Jetten's minority coalition has plummeted from 44% to 33% in polling just seven months into office. Budget talks are stalled in a fragmented parliament. Consumer confidence deteriorated sharply. The PVV far-right fell to 12% but combined far-right forces remain potent. Recent UN speech defending ICC against Trump showed assertive internationalism amid mounting domestic pressures.",
         "sources": [
-          "https://politpro.eu/en/netherlands/opinion-polls/2026",
-          "https://tradingeconomics.com/netherlands/consumer-confidence",
           "https://politpro.eu/en/netherlands",
-          "https://nltimes.nl/2026/03/14/dutch-pms-centrist-d66-party-bleeding-support-move-towards-right-wing-policies"
+          "https://en.wikipedia.org/wiki/2025_Dutch_general_election",
+          "https://www.theparliamentmagazine.eu/news/article/rob-jettens-first-year-in-power",
+          "https://www.indexbox.io/blog/dutch-consumer-confidence-edges-up-to-33-in-september-2026/"
         ]
       }
     },
@@ -415,8 +415,8 @@
       "far_right_party": "Chega",
       "tenure": {
         "took_office": "2024-04-02",
-        "days_in_office": 882,
-        "years_in_office": 2.41
+        "days_in_office": 912,
+        "years_in_office": 2.5
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.86,
@@ -429,25 +429,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 115,
+        "angle": 110,
         "doom_score": 68,
         "phase": 2,
-        "coalition_pct_now": 24.9,
-        "coalition_pct_last_election": 31.21,
-        "far_right_pct_now": 24.3,
-        "far_right_pct_last_election": 22.76,
+        "coalition_pct_now": 23.5,
+        "coalition_pct_last_election": 32.0,
+        "far_right_pct_now": 26.2,
+        "far_right_pct_last_election": 22.8,
         "last_election_year": 2025,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": -18.7,
+        "cci_now": -20.6,
         "cci_year_ago": -16.5,
-        "cci_source": "EU ESI (Portugal INE)",
-        "analysis": "Montenegro's coalition has plummeted from 31% to 25% while Chega consolidates at 24%, effectively tying the government. Consumer confidence hit two-year lows following Storm Kristin crisis mismanagement that forced a ministerial resignation. Immigration legislation passed with Chega support signals growing far-right influence over policy direction.",
+        "cci_source": "INE Portugal",
+        "analysis": "Montenegro's coalition has plummeted from 32% to 23.5%, now trailing both Socialists and Chega. His government survived a September no-confidence vote only because PS abstained. Summer scandals including the school exam digital system collapse have damaged credibility. Consumer confidence deteriorated sharply year-over-year. Chega surging to 26% represents existential threat.",
         "sources": [
           "https://politpro.eu/en/portugal",
-          "https://tradingeconomics.com/portugal/consumer-confidence",
-          "https://en.wikipedia.org/wiki/Lu%C3%ADs_Montenegro",
-          "https://www.oecd.org/en/publications/oecd-economic-surveys-portugal-2026_025b3445-en.html"
+          "https://portugaldecoded.substack.com/p/three-polls-show-ad-government-losing",
+          "https://www.bloomberg.com/news/articles/2026-09-08/portugal-government-survives-far-right-chega-no-confidence-vote",
+          "https://www.instaforex.com/forex-news/3192824"
         ]
       }
     },
@@ -464,8 +464,8 @@
       "far_right_party": "Progress Party",
       "tenure": {
         "took_office": "2021-10-14",
-        "days_in_office": 1783,
-        "years_in_office": 4.88
+        "days_in_office": 1813,
+        "years_in_office": 4.96
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.09,
@@ -478,25 +478,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 107,
-        "doom_score": 65,
+        "angle": 115,
+        "doom_score": 72,
         "phase": 2,
-        "coalition_pct_now": 22.6,
-        "coalition_pct_last_election": 28.0,
-        "far_right_pct_now": 30.0,
-        "far_right_pct_last_election": 23.9,
+        "coalition_pct_now": 22.0,
+        "coalition_pct_last_election": 28.02,
+        "far_right_pct_now": 30.2,
+        "far_right_pct_last_election": 23.85,
         "last_election_year": 2025,
         "approval_now": null,
         "approval_at_inauguration": null,
         "cci_now": -9.4,
-        "cci_year_ago": -4.7,
-        "cci_source": "Finans Norge",
-        "analysis": "Progress Party surged to 30% in polls, overtaking Labour's 22.6%, reversing their September 2025 election result. Consumer confidence deteriorated to -9.4 in Q1 2026. King Harald V's death on August 28 dominated recent news as Støre navigates national mourning amid declining political support and persistent inflation above target.",
+        "cci_year_ago": -3.6,
+        "cci_source": "Finance Norway/Verian",
+        "analysis": "Progress Party surges to 30% in polls, overtaking Labour's 22%, just one year after Støre's re-election victory. Centre Party abandoned coalition in early 2025, leaving minority Labour government. Cabinet reshuffle in September failed to stem hemorrhaging support amid broken campaign promises on ferries and student debt relief.",
         "sources": [
           "https://politpro.eu/en/norway",
-          "https://www.lifeinnorway.net/norway-election-2025/",
+          "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
           "https://tradingeconomics.com/norway/consumer-confidence",
-          "https://www.regjeringen.no/en/whats-new/news-and-press-releases/id2006120/"
+          "https://en.wikipedia.org/wiki/Jonas_Gahr_St%C3%B8re"
         ]
       }
     },
@@ -514,8 +514,8 @@
       "far_right_party": "Sanseito",
       "tenure": {
         "took_office": "2025-10-21",
-        "days_in_office": 315,
-        "years_in_office": 0.86
+        "days_in_office": 345,
+        "years_in_office": 0.94
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.19,
@@ -528,25 +528,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 15,
-        "doom_score": 25,
+        "angle": 35,
+        "doom_score": 30,
         "phase": 1,
-        "coalition_pct_now": 75.7,
-        "coalition_pct_last_election": 46.2,
+        "coalition_pct_now": 49.1,
+        "coalition_pct_last_election": 41.1,
         "far_right_pct_now": 3.2,
-        "far_right_pct_last_election": 0.6,
+        "far_right_pct_last_election": 0.4,
         "last_election_year": 2024,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": 40.0,
-        "cci_year_ago": 35.3,
-        "cci_source": "Cabinet Office Japan",
-        "analysis": "Takaichi's LDP-JIP coalition commands a historic two-thirds supermajority after February's landslide victory. Consumer confidence at seven-year highs supports her position. Far-right Sanseito remains marginal at 3% despite growth. September cabinet reshuffle and fiscal debates over sales tax suspension create modest political tension despite her strong mandate.",
+        "cci_now": 98.42,
+        "cci_year_ago": 98.5,
+        "cci_source": "OECD CCI",
+        "analysis": "Takaichi secured a historic supermajority in February 2026 snap election with LDP-Ishin coalition winning 316 seats. Recent cabinet reshuffle retained key ministers, signaling continuity. Immigration policy revisions address citizen concerns over rising foreign population. Far-right Sanseito quintupled seats to 15 but remains minor party. LDP-backed candidate won decisive Okinawa governorship.",
         "sources": [
-          "https://www.brookings.edu/articles/japans-thunderbolt-election-takaichi-resets-politics-economics-and-diplomacy/",
-          "https://tradingeconomics.com/japan/consumer-confidence",
+          "https://en.wikipedia.org/wiki/2026_Japanese_general_election",
           "https://www.bloomberg.com/graphics/2026-japan-election-results/",
-          "https://langleyesquire.com/en/japanese-politics-updates-20260823/"
+          "https://www.bizstats-dashboard.com/en/macro/indicator/consumer_confidence/",
+          "https://www.washingtontimes.com/news/2026/sep/17/japans-hawkish-takaichi-flexes-domestic-political-muscle-amid/"
         ]
       }
     },
@@ -565,8 +565,8 @@
       "far_right_party": "EKRE",
       "tenure": {
         "took_office": "2024-07-23",
-        "days_in_office": 770,
-        "years_in_office": 2.11
+        "days_in_office": 800,
+        "years_in_office": 2.19
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.58,
@@ -579,25 +579,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 82,
-        "doom_score": 75,
-        "phase": 1,
-        "coalition_pct_now": 27.0,
-        "coalition_pct_last_election": 54.3,
-        "far_right_pct_now": 13.8,
-        "far_right_pct_last_election": 16.1,
+        "angle": 135,
+        "doom_score": 82,
+        "phase": 2,
+        "coalition_pct_now": 15.4,
+        "coalition_pct_last_election": 53.8,
+        "far_right_pct_now": 13.4,
+        "far_right_pct_last_election": 16.05,
         "last_election_year": 2023,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": -32.5,
-        "cci_year_ago": -26.6,
-        "cci_source": "EU ESI",
-        "analysis": "Michal's coalition lost its parliamentary majority in August 2026 after MP defections, while polling shows catastrophic collapse from 54% to 27%. Consumer confidence remains deeply negative at -32.5 points. The government faces fiscal pressure, prompting gambling tax reviews. Opposition surge led by center-right Isamaa (26.5%), not far-right EKRE (13.8%), which has declined since 2023.",
+        "cci_now": 94.6,
+        "cci_year_ago": 97.8,
+        "cci_source": "OECD CCI",
+        "analysis": "Michal's Reform-E200 coalition has collapsed from 53.8% to 15.4% since 2023. After expelling Social Democrats in March 2025, the minority government now faces Isamaa leading polls at 23.6%. Reform member Kersna recently stated winning 20 seats would be 'achievable' – down from current 37 – signaling acceptance of historic defeat ahead of 2027 elections.",
         "sources": [
-          "https://politpro.eu/en/estonia",
-          "https://en.wikipedia.org/wiki/Kristen_Michal%27s_cabinet",
-          "https://www.theglobaleconomy.com/Estonia/consumer_confidence_survey/",
-          "https://igamingexpert.com/regions/europe/estonia-gambling-tax-changes"
+          "https://politpro.eu/en/estonia/election/parliament/2027",
+          "https://en.wikipedia.org/wiki/Kristen_Michal's_cabinet",
+          "https://www.bizstats-dashboard.com/en/macro/ranking/consumer_confidence/",
+          "https://ua.news/en/world/partiia-reform-estoniyi-pide-na-vibori-z-premierom-mikhalom-err-news"
         ]
       }
     },
@@ -616,8 +616,8 @@
       "far_right_party": "Sweden Democrats",
       "tenure": {
         "took_office": "2022-10-18",
-        "days_in_office": 1414,
-        "years_in_office": 3.87
+        "days_in_office": 1444,
+        "years_in_office": 3.95
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.54,
@@ -630,25 +630,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 120,
-        "doom_score": 65,
+        "angle": 178,
+        "doom_score": 92,
         "phase": 2,
-        "coalition_pct_now": 26.6,
-        "coalition_pct_last_election": 29.7,
-        "far_right_pct_now": 19.2,
+        "coalition_pct_now": 31.4,
+        "coalition_pct_last_election": 29.0,
+        "far_right_pct_now": 17.5,
         "far_right_pct_last_election": 20.5,
         "last_election_year": 2022,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": 98.0,
+        "cci_now": 102.2,
         "cci_year_ago": 93.2,
-        "cci_source": "National Institute of Economic Research",
-        "analysis": "Kristersson's coalition trails opposition ahead of Sept 13 election, down from 49.6% in 2022 to 46.6% now. Sweden Democrats remain key support party at 19.2%. Rift in Tidö cooperation intensifies pressure. Recent school sword attack killed teenager, highlighting law-and-order concerns. Macron visit strengthened defense ties. Consumer confidence improved but coalition defeat appears imminent.",
+        "cci_source": "National Institute Sweden KI",
+        "analysis": "Kristersson's coalition lost the September 13 election by just 3 seats despite the Sweden Democrats' support. The far-right party dropped 3 points to 17.5%, signaling voter rejection of their influence. Kristersson resigned September 17; Andersson now tasked with forming government. Consumer confidence surged to 102.2, highest since 2024, as voters opted for change.",
         "sources": [
-          "https://www.bloomberg.com/news/articles/2026-08-26/sweden-poll-shows-opposition-lead-narrows-before-september-vote",
-          "https://politpro.eu/en/sweden",
-          "https://www.fx.co/en/forex-news/3122915",
-          "https://www.dailynorthern.com/29745/rift-puts-kristerssons-government-strategy-under-pressure/"
+          "https://en.wikipedia.org/wiki/2026_Swedish_general_election",
+          "https://www.aljazeera.com/news/2026/9/17/sweden-prime-minister-to-resign-as-left-wing-bloc-seals-narrow-election-win",
+          "https://www.newsquawk.com/headlines/swedish-consumer-confidence-sep-1022-prev-984",
+          "https://vancouverisland.ctvnews.ca/world/article/swedens-prime-minister-kristersson-to-resign-after-left-leaning-opposition-narrowly-wins-election/"
         ]
       }
     },
@@ -668,8 +668,8 @@
       "far_right_party": "Finns Party",
       "tenure": {
         "took_office": "2023-06-20",
-        "days_in_office": 1169,
-        "years_in_office": 3.2
+        "days_in_office": 1199,
+        "years_in_office": 3.28
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.17,
@@ -682,25 +682,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 195,
-        "doom_score": 68,
+        "angle": 190,
+        "doom_score": 55,
         "phase": 3,
-        "coalition_pct_now": 38.1,
-        "coalition_pct_last_election": 40.9,
-        "far_right_pct_now": 14.9,
+        "coalition_pct_now": 38.8,
+        "coalition_pct_last_election": 49.4,
+        "far_right_pct_now": 15.3,
         "far_right_pct_last_election": 20.1,
         "last_election_year": 2023,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": -5.3,
-        "cci_year_ago": -8.6,
+        "cci_now": -4.9,
+        "cci_year_ago": -6.6,
         "cci_source": "Statistics Finland CCI",
-        "analysis": "Orpo governs with far-right Finns Party holding Finance Ministry. Coalition down 5 points from 2023 election to 38% as SDP leads at 24%. Government pursuing harsh immigration restrictions and austerity despite €12.9bn deficit. Finns Party gaining while NCP collapses to 17%. Elections April 2027.",
+        "analysis": "Orpo's coalition with far-right Finns Party has lost 10.6 points since 2023 election, now polling at 38.8%. Recent tensions include Finns ministers wearing 'Send Them Back' caps and SDP calling no-confidence vote over Middle East policy. Budget deficit near €13bn as austerity measures drive voter dissatisfaction, particularly harming Finns Party support.",
         "sources": [
-          "https://www.helsinkitimes.fi/finland/finland-news/politics/29174-hs-poll-national-coalition-support-falls-to-five-year-low.html",
-          "https://www.helsinkitimes.fi/finland/finland-news/politics/29130-finns-party-reaches-highest-support-since-2024-yle-poll-shows.html",
-          "https://stat.fi/en/publication/cmf5h1jgw3ng407ur2k1gaxbr",
-          "https://www.helsinkitimes.fi/finland/finland-news/politics/29122-finland-plans-12-9bn-deficit-in-2027-budget.html"
+          "https://politpro.eu/en/finland",
+          "https://www.helsinkitimes.fi/finland/finland-news/politics/29219-orpo-government-starts-final-budget-talks-with-1-billion-in-savings.html",
+          "https://www.byteseu.com/2404777/",
+          "https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election"
         ]
       }
     },
@@ -717,8 +717,8 @@
       "far_right_party": "Greek Solution",
       "tenure": {
         "took_office": "2019-07-08",
-        "days_in_office": 2612,
-        "years_in_office": 7.15
+        "days_in_office": 2642,
+        "years_in_office": 7.23
       },
       "macro": {
         "gdp_growth_yoy_pct": 2.07,
@@ -731,25 +731,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 70,
+        "angle": 72,
         "doom_score": 52,
         "phase": 1,
-        "coalition_pct_now": 27.5,
-        "coalition_pct_last_election": 40.79,
-        "far_right_pct_now": 8.5,
-        "far_right_pct_last_election": 4.45,
+        "coalition_pct_now": 30.0,
+        "coalition_pct_last_election": 40.6,
+        "far_right_pct_now": 7.3,
+        "far_right_pct_last_election": 4.4,
         "last_election_year": 2023,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": -52.5,
-        "cci_year_ago": -49.2,
-        "cci_source": "EU ESI",
-        "analysis": "Mitsotakis faces mounting pressure with support dropping from 40.8% to 27.5%, while 65% say Greece moves in wrong direction. Tsipras launched new ELAS party in May, activist Karystianou formed anti-corruption party, fragmenting opposition. Greek Solution remains steady at 8.5% but not dominant threat. Cost-of-living concerns persist despite economic growth.",
+        "cci_now": 98.6,
+        "cci_year_ago": 98.4,
+        "cci_source": "OECD CCI",
+        "analysis": "Mitsotakis unveiled a €2 billion economic support package in September 2026 to address cost-of-living pressures ahead of spring 2027 elections. New Democracy has fallen to 30% from 40.6% in 2023, but maintains a solid lead over fragmented opposition. Greek Solution doubled to 7.3% but remains marginal. Mitsotakis targets third consecutive majority.",
         "sources": [
-          "https://politpro.eu/en/greece",
-          "https://en.protothema.gr/2026/08/25/interview-poll-new-democracy-leads-with-26-5-tsiprass-ela-s-falls-to-14-5-while-karytianou-drops-to-3-6/",
-          "https://tradingeconomics.com/greece/consumer-confidence/forecast",
-          "https://greekreporter.com/2026/05/27/mitsotakis-mocks-tsipras-new-elas-party-greece-political-babel/"
+          "https://greekcitytimes.com/2026/09/17/poll-new-democracy-elas-tsipras-september-2026",
+          "https://www.bloomberg.com/news/articles/2026-09-04/greek-premier-prepares-economic-support-plan-as-election-nears",
+          "https://greekreporter.com/2026/09/06/greek-pm-mitsotakis-elections-spring/",
+          "https://www.bizstats-dashboard.com/en/macro/ranking/consumer_confidence/"
         ]
       }
     },
@@ -768,8 +768,8 @@
       "far_right_party": "FPÖ",
       "tenure": {
         "took_office": "2025-03-03",
-        "days_in_office": 547,
-        "years_in_office": 1.5
+        "days_in_office": 577,
+        "years_in_office": 1.58
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.62,
@@ -783,24 +783,24 @@
       },
       "classification": {
         "angle": 135,
-        "doom_score": 75,
+        "doom_score": 72,
         "phase": 2,
-        "coalition_pct_now": 43.6,
+        "coalition_pct_now": 42.9,
         "coalition_pct_last_election": 56.5,
-        "far_right_pct_now": 37.6,
+        "far_right_pct_now": 38.0,
         "far_right_pct_last_election": 28.8,
         "last_election_year": 2024,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": -19.2,
+        "cci_now": -19.0,
         "cci_year_ago": -16.0,
         "cci_source": "EU ESI",
-        "analysis": "Stocker's historic three-party coalition has collapsed in polls, down from 56.5% at election to 43.6% now, while FPÖ surged to 37.6%. Inflation hit 4.1% in August amid austerity talks. Coalition speculation about former Chancellor Kurz's return fuels internal ÖVP tensions. Consumer confidence deteriorated sharply. The coalition would lose its majority if elections were held today.",
+        "analysis": "Stocker's unprecedented three-party coalition formed to block the election-winning FPÖ has collapsed in polls from 56.5% to 42.9%, losing its parliamentary majority. The far-right surged to 38%, gaining 9.2 points. SPÖ crashed to historic lows in mid-teens. Stocker adopted far-right rhetoric on Islam in late August, signaling desperation as cordon sanitaire weakens.",
         "sources": [
           "https://politpro.eu/en/austria",
-          "https://voiceofvienna.org/austrias-stocker-hints-at-new-austerity-amid-budget-pressures/",
-          "https://www.theglobaleconomy.com/Austria/consumer_confidence_survey/",
-          "https://en.wikipedia.org/wiki/Stocker_government"
+          "https://brusselssignal.eu/2026/09/austrian-social-democrats-sink-to-record-low-in-polls/",
+          "https://brusselssignal.eu/2026/09/austrian-chancellor-stocker-calls-for-constitutional-ban-on-political-islam/",
+          "https://www.ceicdata.com/en/indicator/austria/consumer-confidence-net-balance"
         ]
       }
     },
@@ -821,8 +821,8 @@
       "far_right_party": "Vlaams Belang",
       "tenure": {
         "took_office": "2025-02-03",
-        "days_in_office": 575,
-        "years_in_office": 1.57
+        "days_in_office": 605,
+        "years_in_office": 1.66
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.98,
@@ -835,25 +835,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 35,
-        "doom_score": 45,
-        "phase": 1,
-        "coalition_pct_now": 57.3,
-        "coalition_pct_last_election": 60.0,
-        "far_right_pct_now": 16.0,
-        "far_right_pct_last_election": 13.3,
+        "angle": 130,
+        "doom_score": 65,
+        "phase": 2,
+        "coalition_pct_now": 39.0,
+        "coalition_pct_last_election": 49.83,
+        "far_right_pct_now": 22.0,
+        "far_right_pct_last_election": 13.77,
         "last_election_year": 2024,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": -7.0,
-        "cci_year_ago": -1.0,
+        "cci_now": -10.0,
+        "cci_year_ago": -12.0,
         "cci_source": "National Bank of Belgium",
-        "analysis": "De Wever's Arizona coalition governs with stable 57% majority despite consumer confidence falling from -1 to -7. Vlaams Belang polls second nationally but remains cordoned off. Recent India visit signals active governance on trade and defense, though economic sentiment and far-right presence create mild mid-term headwinds.",
+        "analysis": "De Wever faces severe fiscal crisis requiring €10 billion in cuts by 2029, triggering austerity protests and deteriorating consumer confidence. Vlaams Belang surges to 27.8% in Flanders, highest since 2024 election, as coalition drops 10+ points nationally. Government warns only one more budget cycle possible before institutional reform needed.",
         "sources": [
-          "https://politpro.eu/en/belgium",
-          "https://bitcoinworld.co.in/belgium-consumer-confidence-august/",
-          "https://tradingeconomics.com/belgium/consumer-confidence/news/486868",
-          "https://thechenabtimes.com/2026/08/31/belgium-prime-minister-to-visit-india-for-bilateral-talks-and-business-engagements/"
+          "https://aa.com.tr/en/europe/far-right-and-far-left-surge-in-belgian-voting-poll/4061911",
+          "https://time.news/bart-de-wever-warns-belgium-must-find-10-billion-euros-by-2029/",
+          "https://www.fx.co/en/forex-news/3178801",
+          "https://www.brusselstimes.com/politics"
         ]
       }
     },
@@ -872,8 +872,8 @@
       "far_right_party": "NZ First",
       "tenure": {
         "took_office": "2023-11-27",
-        "days_in_office": 1009,
-        "years_in_office": 2.76
+        "days_in_office": 1039,
+        "years_in_office": 2.84
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.46,
@@ -886,25 +886,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 78,
-        "doom_score": 65,
+        "angle": 85,
+        "doom_score": 75,
         "phase": 1,
-        "coalition_pct_now": 49.0,
-        "coalition_pct_last_election": 54.5,
-        "far_right_pct_now": 7.5,
-        "far_right_pct_last_election": 6.5,
+        "coalition_pct_now": 48.0,
+        "coalition_pct_last_election": 52.8,
+        "far_right_pct_now": 9.0,
+        "far_right_pct_last_election": 6.08,
         "last_election_year": 2023,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": 94.7,
-        "cci_year_ago": 90.9,
-        "cci_source": "Westpac McDermott Miller CCI",
-        "analysis": "Luxon survived his second confidence vote in August 2026 after Defence Minister Chris Penk launched a destabilizing leadership challenge. National has collapsed to 31% from 39% at election, though coalition partners ACT and NZ First have gained, keeping the government at 49%. Labour remains weak at 24%, unable to capitalize on government troubles.",
+        "cci_now": 94.6,
+        "cci_year_ago": 92.4,
+        "cci_source": "ANZ-Roy Morgan",
+        "analysis": "Luxon's coalition has collapsed from 52.8% to 48%, losing its parliamentary majority ahead of the November 7 election. He survived an August leadership challenge but polls show opposition ahead 64-59 seats. NZ First remains at 9%, not a dominant far-right force. Economy struggles and consumer confidence weak despite slight improvements.",
         "sources": [
-          "https://www.roymorgan.com/findings/10321-nz-national-voting-intention-august-2026",
-          "https://www.abc.net.au/news/2026-08-12/new-zealand-pm-christopher-luxon-confidence-vote/107027330",
-          "https://tradingeconomics.com/new-zealand/consumer-confidence",
-          "https://elections.nz/media-and-news/2023/official-results-for-the-2023-general-election"
+          "https://theconversation.com/nz-election-poll-watch-minor-parties-gain-as-labour-and-national-slide-292993",
+          "https://www.1news.co.nz/2026/09/28/poll-greens-surge-to-best-result-ever-as-national-labour-slide-further/",
+          "https://www.abc.net.au/news/2026-08-11/new-zealand-leadership-speculation-christopher-luxon/107024226",
+          "https://www.investing.com/news/economic-indicators/new-zealand-consumer-confidence-improves-in-september-survey-shows-4256698"
         ]
       }
     },
@@ -923,8 +923,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2022-10-22",
-        "days_in_office": 1410,
-        "years_in_office": 3.86
+        "days_in_office": 1440,
+        "years_in_office": 3.94
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.54,
@@ -937,25 +937,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 210,
+        "angle": 205,
         "doom_score": 65,
         "phase": 3,
-        "coalition_pct_now": 40.0,
-        "coalition_pct_last_election": 43.0,
+        "coalition_pct_now": 40.9,
+        "coalition_pct_last_election": 43.8,
         "far_right_pct_now": null,
         "far_right_pct_last_election": null,
         "last_election_year": 2022,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": 94.5,
+        "cci_now": 91.2,
         "cci_year_ago": 96.8,
         "cci_source": "ISTAT",
-        "analysis": "Meloni's far-right coalition polls at 40% versus 43% in 2022, below majority threshold. Consumer confidence has declined 2.3 points year-over-year. She campaigned personally for a justice system referendum in March, demonstrating continued institutional reform efforts. Coalition partners Lega and Forza Italia have weakened significantly since taking power.",
+        "analysis": "Meloni became Italy's longest-serving PM since 1946, but faces mounting pressure. Her coalition has slipped to 40.9% from 43.8% at election. Consumer confidence plunged to five-month low of 91.2 in September. New far-right party Futuro Nazionale polls at 8%, fracturing coalition as Salvini's Lega collapses. Meloni pushes burqa ban ahead of 2027 election.",
         "sources": [
           "https://politpro.eu/en/italy",
-          "https://www.istat.it/en/press-release/consumer-and-business-confidence-august-2026/",
-          "https://www.bloomberg.com/news/articles/2026-03-23/meloni-hits-an-unexpected-hurdle-on-way-to-re-election-campaign",
-          "https://statista.com/statistics/1465673/results-elections-italy"
+          "https://www.thenationalnews.com/news/europe/2026/09/04/giorgia-meloni-congratulated-on-becoming-modern-italys-longest-serving-leader/",
+          "https://www.investing.com/news/economic-indicators/italy-business-and-consumer-confidence-falls-in-september-4924315",
+          "https://www.aljazeera.com/news/2026/9/20/meloni-promises-to-ban-burqas-niqabs-in-italys-schools"
         ]
       }
     },
@@ -974,8 +974,8 @@
       "far_right_party": "SPD",
       "tenure": {
         "took_office": "2025-12-09",
-        "days_in_office": 266,
-        "years_in_office": 0.73
+        "days_in_office": 296,
+        "years_in_office": 0.81
       },
       "macro": {
         "gdp_growth_yoy_pct": 2.58,
@@ -988,25 +988,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 105,
-        "doom_score": 62,
+        "angle": 160,
+        "doom_score": 68,
         "phase": 2,
-        "coalition_pct_now": 45.0,
-        "coalition_pct_last_election": 50.0,
-        "far_right_pct_now": 7.1,
-        "far_right_pct_last_election": 8.0,
+        "coalition_pct_now": 43.7,
+        "coalition_pct_last_election": 49.03,
+        "far_right_pct_now": 7.5,
+        "far_right_pct_last_election": 7.78,
         "last_election_year": 2025,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": 110.4,
-        "cci_year_ago": 111.0,
-        "cci_source": "Czech Statistical Office",
-        "analysis": "Babiš's coalition with far-right SPD has lost 5 points since the October 2025 election. In late August, parliament overrode President Pavel's veto of budget legislation, with Pavel criticizing the government for dismissing his objections. Opposition slammed Babiš's drought-prevention pledge as inadequate compared to the previous government's six-times-larger allocation. Consumer confidence has dipped slightly from December inauguration levels.",
+        "cci_now": 101.0,
+        "cci_year_ago": 107.4,
+        "cci_source": "OECD CCI",
+        "analysis": "Babiš faces no-confidence vote over record budget deficit and conflict of interest. Far-right SPD in coalition, its leader chairs Chamber. Government halted Ukraine military aid, causing Western concerns. Coalition polling down 5.3 points since election. Consumer confidence declined from October 2025 peak.",
         "sources": [
           "https://politpro.eu/en/czechia",
-          "https://tradingeconomics.com/czech-republic/consumer-confidence",
-          "https://www.expats.cz/czech-news/article/czech-news-in-brief-for-august-25-2026-tuesday-top-morning-headlines",
-          "https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election"
+          "https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election",
+          "https://www.washingtonpost.com/world/2026/09/29/czech-government-babis-noconfidence-vote/d224f138-bc20-11f1-81fc-9b76f8343b6c_story.html",
+          "https://www.usnews.com/news/world/articles/2026-09-29/czechs-would-be-ready-to-respond-to-attack-on-baltics-prime-minister-babis-says"
         ]
       }
     },
@@ -1021,8 +1021,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2025-01-20",
-        "days_in_office": 589,
-        "years_in_office": 1.61
+        "days_in_office": 619,
+        "years_in_office": 1.69
       },
       "macro": {
         "gdp_growth_yoy_pct": 2.16,
@@ -1043,17 +1043,17 @@
         "far_right_pct_now": null,
         "far_right_pct_last_election": null,
         "last_election_year": null,
-        "approval_now": 38.0,
+        "approval_now": 36.8,
         "approval_at_inauguration": 47.0,
-        "cci_now": 96.2,
+        "cci_now": 81.9,
         "cci_year_ago": 94.2,
-        "cci_source": "OECD CCI",
-        "analysis": "Trump faces historic disapproval heading into 2026 midterms, with support collapsing to 33-38% amid tariff-driven inflation concerns. Economic sanctions strategy against Iran follows failed military strikes. Republican base erosion accelerates as independent approval hits 34%, below 2018 wave threshold. Supreme Court ballroom ruling provides minor reprieve amid broader institutional tensions.",
+        "cci_source": "Conference Board CCI",
+        "analysis": "Trump's approval has plunged to 32-37% from 47% at inauguration, with Republican support eroding. Consumer confidence hit a 12-year low at 81.9 amid inflation fears. A government shutdown fight, press bans on CNN, and record-low midterm ratings signal severe Phase III deterioration with base fracturing and institutional attacks intensifying.",
         "sources": [
-          "https://thehill.com/homenews/administration/6051604-trump-approval-ratings-summer-midterm-elections/",
-          "https://www.pewresearch.org/short-reads/2026/08/06/trumps-job-approval-rating-is-low-by-historical-standards/",
-          "https://en.macromicro.me/series/42753/united-states-oecd-consumer-confidence-index",
-          "https://www.cnn.com/2026/08/26/world/live-news/iran-war-trump"
+          "https://uspollingdata.com/polls/trump-approval/",
+          "https://www.morningstar.com/news/pr-newswire/20260929ny59176/us-consumer-confidence-fell-in-september",
+          "https://heathercoxrichardson.substack.com/p/september-26-2026",
+          "https://time.com/article/2026/10/01/donald-trump-2026-interview/"
         ]
       }
     },
@@ -1070,8 +1070,8 @@
       "far_right_party": "Mi Hazánk",
       "tenure": {
         "took_office": "2026-05-09",
-        "days_in_office": 115,
-        "years_in_office": 0.31
+        "days_in_office": 145,
+        "years_in_office": 0.4
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.51,
@@ -1084,25 +1084,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 278,
+        "angle": 280,
         "doom_score": 25,
         "phase": 4,
-        "coalition_pct_now": 65.9,
-        "coalition_pct_last_election": 54.0,
-        "far_right_pct_now": 7.6,
-        "far_right_pct_last_election": 5.5,
+        "coalition_pct_now": 63.6,
+        "coalition_pct_last_election": 53.18,
+        "far_right_pct_now": 8.2,
+        "far_right_pct_last_election": 5.63,
         "last_election_year": 2026,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": -19.5,
-        "cci_year_ago": -33.1,
-        "cci_source": "GKI Consumer Confidence",
-        "analysis": "Magyar completed his first 100 days implementing rule-of-law and anti-corruption reforms while restoring EU relations. Consumer confidence declined in August after a six-month rally, dropping 4 points as economic sentiment cooled. The government faces pressure to unlock 16 billion euros in frozen EU funds by end-August deadline while maintaining overwhelming parliamentary supermajority.",
+        "cci_now": -17.8,
+        "cci_year_ago": -27.8,
+        "cci_source": "EU ESI",
+        "analysis": "Magyar's Tisza government maintains strong support five months after its historic landslide, polling at 63.6% versus 53.2% at election. Parliament stripped his immunity September 28 for criminal investigation, testing institutional independence. Consumer confidence surged 13.5 points year-over-year, highest globally. Mi Hazánk remains contained at 8.2%. Early honeymoon pressures emerging but fundamentals solid.",
         "sources": [
-          "https://politpro.eu/en/hungary",
-          "https://research.gki.hu/en/2026/08/27/gkis-economic-sentiment-index-falls-in-august-after-a-6-month-rally/",
-          "https://balkaninsight.com/2026/08/21/democracy-digest-hungarys-public-media-news-back-on-air-as-magyar-marks-100-days/rd/",
-          "https://www.ipsos.com/en/ipsos-consumer-confidence-august-2026"
+          "https://hungaryinsider.substack.com/p/tisza-remains-above-60-but-the-latest",
+          "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election",
+          "https://www.ipsos.com/en/ipsos-consumer-confidence-september-2026",
+          "https://www.washingtonpost.com/world/2026/09/28/hungary-prime-minister-orban-immunity-lifted/6d5956c0-bb19-11f1-81fc-9b76f8343b6c_story.html"
         ]
       }
     },
@@ -1121,8 +1121,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2023-10-25",
-        "days_in_office": 1042,
-        "years_in_office": 2.85
+        "days_in_office": 1072,
+        "years_in_office": 2.93
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.81,
@@ -1135,25 +1135,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 220,
-        "doom_score": 72,
+        "angle": 265,
+        "doom_score": 85,
         "phase": 3,
-        "coalition_pct_now": 29.3,
-        "coalition_pct_last_election": 43.2,
-        "far_right_pct_now": 10.8,
-        "far_right_pct_last_election": 4.8,
+        "coalition_pct_now": 27.0,
+        "coalition_pct_last_election": 43.26,
+        "far_right_pct_now": 12.2,
+        "far_right_pct_last_election": 4.75,
         "last_election_year": 2023,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": -28.2,
-        "cci_year_ago": -23.1,
+        "cci_now": -25.7,
+        "cci_year_ago": -13.4,
         "cci_source": "EU ESI",
-        "analysis": "Fico's coalition has collapsed from 43% to 29% in polls as fiscal austerity bites. Consumer confidence hit three-year lows amid tax hikes and wage freezes. Mass protests continue against institutional dismantling. October 2026 local elections loom as critical test. Economy deteriorating with subdued 1% growth projected.",
+        "analysis": "Coalition faces imminent collapse after junior partner SNS voted to dismiss environment minister on September 29. Fico threatens January snap elections as government loses parliamentary majority. Coalition polling collapsed from 43% (2023 election) to 27% now, hemorrhaging voters to far-right Republika. Consumer confidence deteriorated sharply to -25.7 from -13.4 year ago.",
         "sources": [
           "https://politpro.eu/en/slovakia",
-          "https://tradingeconomics.com/slovakia/consumer-confidence",
-          "https://china-cee.eu/2026/02/10/slovakia-monthly-briefing-the-most-important-political-events-awaiting-slovakia-in-2026/",
-          "https://balkaninsight.com/2026/01/14/slovakia-in-2026-a-year-of-further-polarisation/rd/"
+          "https://www.bloomberg.com/news/articles/2026-09-27/slovakia-s-fico-warns-of-snap-vote-as-coalition-majority-at-risk",
+          "https://www.usnews.com/news/world/articles/2026-09-30/slovak-pm-ficos-party-calls-on-coalition-to-end-disputes-as-government-frays",
+          "https://www.fx.co/en/forex-news/3192090"
         ]
       }
     },
@@ -1168,8 +1168,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2023-12-10",
-        "days_in_office": 996,
-        "years_in_office": 2.73
+        "days_in_office": 1026,
+        "years_in_office": 2.81
       },
       "macro": {
         "gdp_growth_yoy_pct": 4.37,
@@ -1182,7 +1182,7 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 220,
+        "angle": 225,
         "doom_score": 72,
         "phase": 3,
         "coalition_pct_now": null,
@@ -1190,17 +1190,17 @@
         "far_right_pct_now": null,
         "far_right_pct_last_election": null,
         "last_election_year": null,
-        "approval_now": 37.1,
-        "approval_at_inauguration": 48.0,
-        "cci_now": 40.23,
-        "cci_year_ago": 46.6,
-        "cci_source": "University Torcuato Di Tella",
-        "analysis": "Milei's approval has plummeted to 37% amid slowing economic recovery and corruption scandals involving his Cabinet chief. Growth forecasts were slashed to 2.7% as the labor market crisis persists. Consumer confidence declined sharply to 40 points. He maintains a 30-33% loyal base ahead of 2027 re-election bid despite widespread dissatisfaction.",
+        "approval_now": 38.0,
+        "approval_at_inauguration": 51.0,
+        "cci_now": 37.8,
+        "cci_year_ago": 39.8,
+        "cci_source": "Ipsos",
+        "analysis": "Milei's approval collapsed from 51% at inauguration to 38% by September 2026, with 58-64% disapproval across polls. Poverty hit 32.3%, government confidence matched term lows, and utility bills surged 944% since 2023. Recent nationalist escalation over Falklands oil and claims of deporting 30,000 'terrorists' reflect far-right governance. Despite narrow first-round polling lead, he trails Kicillof in runoff scenarios.",
         "sources": [
-          "https://www.batimes.com.ar/news/economy/mileis-magic-fades-on-argentinas-slowing-economic-recovery.phtml",
-          "https://thedialogue.org/analysis/why-are-mileis-approval-ratings-falling-in-argentina",
-          "https://www.tradingview.com/news/te_news:576912:0-argentina-consumer-confidence-declines-in-august/",
-          "https://www.upi.com/Top_News/World-News/2026/08/24/latam-argentina-Milei-reelection-chances/6211787589884/"
+          "https://www.riotimesonline.com/argentina-milei-1000-days-polls-approval-2026/",
+          "https://www.usnews.com/news/world/articles/2026-09-24/poverty-rate-tests-argentinas-milei-ahead-of-election",
+          "https://www.ipsos.com/en/ipsos-consumer-confidence-september-2026",
+          "https://www.aljazeera.com/news/2026/9/29/argentinas-milei-threatens-legal-action-over-falklands-oil-project"
         ]
       }
     },
@@ -1222,8 +1222,8 @@
       "far_right_party": "Otzma Yehudit",
       "tenure": {
         "took_office": "2022-12-29",
-        "days_in_office": 1342,
-        "years_in_office": 3.67
+        "days_in_office": 1372,
+        "years_in_office": 3.76
       },
       "macro": {
         "gdp_growth_yoy_pct": 2.93,
@@ -1236,25 +1236,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 255,
-        "doom_score": 72,
+        "angle": 260,
+        "doom_score": 75,
         "phase": 3,
-        "coalition_pct_now": 40.8,
+        "coalition_pct_now": 44.2,
         "coalition_pct_last_election": 53.3,
-        "far_right_pct_now": 7.5,
+        "far_right_pct_now": 6.7,
         "far_right_pct_last_election": 5.0,
         "last_election_year": 2022,
         "approval_now": null,
         "approval_at_inauguration": null,
         "cci_now": 98.82,
-        "cci_year_ago": 99.16,
+        "cci_year_ago": 98.87,
         "cci_source": "OECD CCI",
-        "analysis": "Netanyahu's far-right coalition faces electoral collapse, with Likud plunging from 32 to 19-22 seats in polls. Former war cabinet member Eisenkot's new party leads opposition to 57 seats versus coalition's 48. Otzma Yehudit grew to 9 seats as controversial death penalty law passed in March. New nationalist splinter party Winter threatens to further fracture right-wing bloc ahead of October 27 election.",
+        "analysis": "Netanyahu's far-right coalition faces electoral collapse, polling at 53 seats versus 64 in 2022. His UN speech defended strikes on Iran while courts scrutinize pre-October 7 intelligence failures. Eisenkot's centrist Yashar party has surged to match Likud as the election approaches October 27. The coalition's institutional erosion continues even as defeat looms.",
         "sources": [
-          "https://www.haaretz.com/israel-news/elections/2026-08-26/ty-article/poll-likuds-decline-continues-new-right-wing-party-fails-to-cross-threshold/000001a0-3f77-d1ec-a7ec-7fff54df0000",
-          "https://israelpolicyforum.org/onetwenty/",
+          "https://www.jpost.com/israel-election-2026/article-909918",
+          "https://news.un.org/en/story/2026/09/1168431",
           "https://www.theglobaleconomy.com/Israel/consumer_confidence_survey/",
-          "https://www.timesofisrael.com/topic/2026-israeli-elections/"
+          "https://www.timesofisrael.com/liveblog-september-29-2026/"
         ]
       }
     },
@@ -1269,8 +1269,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2014-08-28",
-        "days_in_office": 4387,
-        "years_in_office": 12.01
+        "days_in_office": 4417,
+        "years_in_office": 12.09
       },
       "macro": {
         "gdp_growth_yoy_pct": 3.6,
@@ -1283,7 +1283,7 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 265,
+        "angle": 233,
         "doom_score": 72,
         "phase": 3,
         "coalition_pct_now": null,
@@ -1291,17 +1291,17 @@
         "far_right_pct_now": null,
         "far_right_pct_last_election": null,
         "last_election_year": null,
-        "approval_now": 46.0,
+        "approval_now": 41.4,
         "approval_at_inauguration": 52.0,
-        "cci_now": 90.8,
-        "cci_year_ago": 83.5,
+        "cci_now": 91.9,
+        "cci_year_ago": 83.9,
         "cci_source": "TÜİK",
-        "analysis": "Erdoğan faces mounting pressure as opposition New Party leads AKP by 8 points. Imprisonment of Istanbul mayor İmamoğlu sparked largest protests in years. June 2026 judicial package criminalizing LGBTQ+ community intensifies authoritarian consolidation. Consumer confidence improving but regime showing late-stage stress with judicial manipulation to weaken opposition. Geopolitical wins mask domestic fragility.",
+        "analysis": "Erdoğan's approval remains at 41% as he pursues another term despite term limits. September saw his justice minister confirm plans to re-elect him in 2028, while international criticism intensified over İmamoğlu's arrest and democratic backsliding. Consumer confidence hit an 8-year high though economic concerns persist.",
         "sources": [
-          "https://turkishminute.com/2026/08/13/ozels-new-party-leads-akp-by-nearly-8-points-in-metropoll-survey/",
-          "https://politpro.eu/en/turkey",
-          "https://aa.com.tr/en/economy/turkiyes-consumer-confidence-index-rises-in-august/4033507",
-          "https://www.atlanticcouncil.org/content-series/inflection-points/a-remarkable-week-for-a-rising-turkey/"
+          "https://www.duvarenglish.com/erdogans-job-approval-rating-down-to-41-percent-poll-shows-news-59099",
+          "https://www.dailysabah.com/business/economy/consumer-confidence-in-turkiye-hits-over-8-year-high",
+          "https://www.turkishminute.com/2026/09/18/turkeys-justice-minister-says-election-will-be-held-in-2028-to-re-elect-erdogan/",
+          "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan"
         ]
       }
     },
@@ -1320,8 +1320,8 @@
       "far_right_party": "Confederation",
       "tenure": {
         "took_office": "2023-12-13",
-        "days_in_office": 993,
-        "years_in_office": 2.72
+        "days_in_office": 1023,
+        "years_in_office": 2.8
       },
       "macro": {
         "gdp_growth_yoy_pct": 3.57,
@@ -1337,22 +1337,22 @@
         "angle": 335,
         "doom_score": 72,
         "phase": 4,
-        "coalition_pct_now": 44.6,
+        "coalition_pct_now": 40.4,
         "coalition_pct_last_election": 53.7,
-        "far_right_pct_now": 15.3,
+        "far_right_pct_now": 14.5,
         "far_right_pct_last_election": 7.2,
         "last_election_year": 2023,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": -9.9,
-        "cci_year_ago": -9.6,
+        "cci_now": -11.9,
+        "cci_year_ago": -11.9,
         "cci_source": "EU ESI",
-        "analysis": "Tusk's coalition has fragmented following Third Way's June 2025 dissolution, with support sliding from 53.7% to 44.6%. Confederation has surged to 15.3%, more than doubling since 2023. Recent tensions include thwarting a Russian assassination plot and ongoing conflicts with President Nawrocki, who won in 2025. Economic growth remains strong but political cohesion deteriorates.",
+        "analysis": "Tusk's coalition has collapsed from 53.7% to 40.4%, with Third Way disbanding in June 2025. The right-wing opposition now projects 239 seats versus government's 200. On September 17, Tusk warned of imminent Russian hybrid attacks. Government disapproval hit 48%, its highest level. Confederation surged to 14.5% from 7.2% at election.",
         "sources": [
+          "https://tvpworld.com/95157323/poland-2027-election-tusk-pis-and-a-divided-right",
           "https://politpro.eu/en/poland",
-          "https://www.kyivpost.com/post/81902",
-          "https://tradingeconomics.com/poland/consumer-confidence",
-          "https://poloniainstitute.net/newsletter/pi-newsletter-august-2026/"
+          "https://www.euronews.com/my-europe/2026/09/17/tusk-intelligence-sees-russian-plan-for-drone-strikes-on-poland-allies",
+          "https://notesfrompoland.com/2026/07/31/the-split-in-polands-opposition-could-help-them-unseat-tusks-government-opinion/"
         ]
       }
     },
@@ -1369,8 +1369,8 @@
       "far_right_party": "People's Party of Canada",
       "tenure": {
         "took_office": "2025-03-14",
-        "days_in_office": 536,
-        "years_in_office": 1.47
+        "days_in_office": 566,
+        "years_in_office": 1.55
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.74,
@@ -1383,25 +1383,25 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 280,
-        "doom_score": 22,
+        "angle": 285,
+        "doom_score": 25,
         "phase": 4,
-        "coalition_pct_now": 46.5,
-        "coalition_pct_last_election": 43.8,
+        "coalition_pct_now": 47.0,
+        "coalition_pct_last_election": 43.76,
         "far_right_pct_now": 2.0,
-        "far_right_pct_last_election": 1.0,
+        "far_right_pct_last_election": 0.7,
         "last_election_year": 2025,
         "approval_now": null,
         "approval_at_inauguration": null,
-        "cci_now": 48.0,
-        "cci_year_ago": 49.5,
-        "cci_source": "Ipsos",
-        "analysis": "Carney swept all three August 31 by-elections, securing majority status. His confrontational stance against Trump's 50% tariffs has boosted approval to 60%, rallying nationalist sentiment. The far-right PPC remains marginal at 2%, while Liberals poll 3 points above their historic 2025 election result. Consumer confidence has stabilized after Q1 weakness.",
+        "cci_now": 96.5,
+        "cci_year_ago": 97.8,
+        "cci_source": "OECD CCI",
+        "analysis": "Carney suspended U.S. trade talks in September, refusing Trump's demands. He's pivoting to the EU with associate membership talks. His Liberals poll at 47%, up from 43.76% at the 2025 election. The PPC remains marginal at 2%. Environmental groups criticize his Bill C-39 streamlining approvals.",
         "sources": [
-          "https://researchco.ca/2026/08/10/cdnpoli-aug2026/",
-          "https://www.axios.com/2026/08/24/carney-trump-tariffs-us-canada-liberal-leader-support",
-          "https://www.ctvnews.ca/politics/",
-          "https://www.ipsos.com/en-ca/consumer-confidence-canada-monthly-update"
+          "https://www.poliwave.com/ca/fed/polls",
+          "https://www.cp24.com/news/canada/2026/09/18/carney-says-canada-is-powerful-and-confident-ahead-of-fall-sitting/",
+          "https://www.cnbc.com/2026/09/17/carney-canada-eu-associate-member.html",
+          "https://www.thetrading.tools/consumer-confidence"
         ]
       }
     },
@@ -1416,8 +1416,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2025-06-04",
-        "days_in_office": 454,
-        "years_in_office": 1.24
+        "days_in_office": 484,
+        "years_in_office": 1.33
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.01,
@@ -1430,7 +1430,7 @@
         "data_year": 2025
       },
       "classification": {
-        "angle": 305,
+        "angle": 340,
         "doom_score": 65,
         "phase": 4,
         "coalition_pct_now": null,
@@ -1438,17 +1438,17 @@
         "far_right_pct_now": null,
         "far_right_pct_last_election": null,
         "last_election_year": null,
-        "approval_now": 40.2,
-        "approval_at_inauguration": 67.0,
-        "cci_now": 104.5,
-        "cci_year_ago": 112.1,
+        "approval_now": 37.9,
+        "approval_at_inauguration": 64.6,
+        "cci_now": 106.6,
+        "cci_year_ago": 109.8,
         "cci_source": "Bank of Korea CCSI",
-        "analysis": "Lee's approval plunged to 40.2% after six consecutive weeks of decline, marking his lowest rating since taking office. Housing policy failures drove 27% of disapproval for a fourth straight week, while security concerns over scaled-back US military exercises and judicial disputes compound political pressure. Consumer confidence fell from February's 8-year high of 112.1 to 104.5 in August.",
+        "analysis": "Lee's approval has plunged 27 points from his July 2025 peak as the post-Yoon impeachment honeymoon fades. Failed cabinet nominations, housing policy failures, and Supreme Court friction have eroded support. Recent DMZ mine blast adds security pressures. Consumer confidence down from year-ago levels amid economic slowdown.",
         "sources": [
-          "https://www.koreaherald.com/article/10849421",
-          "https://www.koreajoongangdaily.com/korea/lees-approval-rating-sinks-to-new-low-poll/12839440",
-          "https://www.koreajoongangdaily.com/business/inflation-stocks-dent-consumer-confidence/12841574",
-          "https://en.sedaily.com/finance/2026/08/29/lees-approval-hits-record-low-as-housing-policy-draws-fire"
+          "https://www.koreaherald.com/article/10885801",
+          "https://thediplomat.com/2026/09/why-is-lee-jae-myungs-approval-rating-dropping/",
+          "https://news.sbs.co.kr/english/article.do?news_id=N1008751395",
+          "https://koreaherald.com/article/10887347"
         ]
       }
     },
@@ -1463,8 +1463,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2024-10-01",
-        "days_in_office": 700,
-        "years_in_office": 1.92
+        "days_in_office": 730,
+        "years_in_office": 2.0
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.56,
@@ -1478,148 +1478,146 @@
       },
       "classification": {
         "angle": 305,
-        "doom_score": 45,
+        "doom_score": 52,
         "phase": 4,
         "coalition_pct_now": null,
         "coalition_pct_last_election": null,
         "far_right_pct_now": null,
         "far_right_pct_last_election": null,
         "last_election_year": null,
-        "approval_now": 64.0,
+        "approval_now": 68.0,
         "approval_at_inauguration": 70.0,
-        "cci_now": 52.8,
-        "cci_year_ago": 53.7,
-        "cci_source": "Ipsos",
-        "analysis": "Sheinbaum's approval dropped to 64% from 70% at inauguration as governing realities bite. August 2026 crisis involved Sinaloa governor facing U.S. drug charges briefly returning to office before backlash forced second leave. She proposed constitutional reform barring dual nationals from presidency. Consumer confidence declined from October 2024 peak as Phase IV honeymoon fades.",
+        "cci_now": 43.5,
+        "cci_year_ago": 46.1,
+        "cci_source": "INEGI",
+        "analysis": "Sheinbaum's approval dropped from 83% peak to 68% amid security challenges and Trump trade tensions. Consumer confidence declined steadily through 2026. She blamed U.S. interference for Sinaloa cartel violence and pushed back against Rubio's election-year rhetoric. USMCA negotiations continue with focus on tariff relief.",
         "sources": [
-          "https://www.pewresearch.com/short-reads/2026/07/16/mexicans-view-president-claudia-sheinbaum-favorably-but-less-so-than-in-2025/",
-          "https://www.ipsos.com/en/ipsos-consumer-confidence-august-2026",
-          "https://www.usnews.com/news/world/articles/2026-08-24/mexico-president-says-sinaloa-governors-brief-return-to-office-was-not-appropriate",
-          "https://www.riotimesonline.com/mexico-dual-nationality-reform-sheinbaum-2026/"
+          "https://mexiconewsdaily.com/politics/sheinbaum-approval-rating-68/",
+          "https://tradingeconomics.com/mexico/consumer-confidence/news/556919",
+          "https://www.kjzz.org/fronteras-desk/2026-09-18/sheinbaum-says-she-and-trump-are-making-trade-advancements-after-call",
+          "https://mexiconewsdaily.com/news/sheinbaum-pledges-continued-military-support-for-sinaloa-again-blaming-us-involvement-violence/"
         ]
       }
     }
   },
   "errors": [],
   "all_sources": [
-    "https://aa.com.tr/en/economy/turkiyes-consumer-confidence-index-rises-in-august/4033507",
-    "https://balkaninsight.com/2026/01/14/slovakia-in-2026-a-year-of-further-polarisation/rd/",
-    "https://balkaninsight.com/2026/08/21/democracy-digest-hungarys-public-media-news-back-on-air-as-magyar-marks-100-days/rd/",
-    "https://bitcoinworld.co.in/belgium-consumer-confidence-august/",
-    "https://china-cee.eu/2026/02/10/slovakia-monthly-briefing-the-most-important-political-events-awaiting-slovakia-in-2026/",
-    "https://elections.nz/media-and-news/2023/official-results-for-the-2023-general-election",
-    "https://en.macromicro.me/series/42753/united-states-oecd-consumer-confidence-index",
-    "https://en.protothema.gr/2026/08/25/interview-poll-new-democracy-leads-with-26-5-tsiprass-ela-s-falls-to-14-5-while-karytianou-drops-to-3-6/",
-    "https://en.sedaily.com/finance/2026/08/29/lees-approval-hits-record-low-as-housing-policy-draws-fire",
-    "https://en.wikipedia.org/wiki/2025_Australian_federal_election",
+    "https://aa.com.tr/en/europe/far-right-and-far-left-surge-in-belgian-voting-poll/4061911",
+    "https://aljazeera.com/news/2026/9/30/is-spains-anti-eviction-decree-a-fix-to-its-housing-crisis",
+    "https://brusselssignal.eu/2026/09/austrian-chancellor-stocker-calls-for-constitutional-ban-on-political-islam/",
+    "https://brusselssignal.eu/2026/09/austrian-social-democrats-sink-to-record-low-in-polls/",
+    "https://demosau.com/news/labor-records-highest-primary-vote-since-february/",
+    "https://en.wikipedia.org/wiki/2023_Finnish_parliamentary_election",
     "https://en.wikipedia.org/wiki/2025_Czech_parliamentary_election",
+    "https://en.wikipedia.org/wiki/2025_Dutch_general_election",
+    "https://en.wikipedia.org/wiki/2025_German_federal_election",
+    "https://en.wikipedia.org/wiki/2025_Norwegian_parliamentary_election",
     "https://en.wikipedia.org/wiki/2026_Danish_general_election",
-    "https://en.wikipedia.org/wiki/2026_Irish_fuel_protests",
-    "https://en.wikipedia.org/wiki/Kristen_Michal%27s_cabinet",
-    "https://en.wikipedia.org/wiki/Lu%C3%ADs_Montenegro",
-    "https://en.wikipedia.org/wiki/Stocker_government",
-    "https://fortune.com/2026/08/25/mette-frederiksen-denmark-plastic-surgery-instagram/",
-    "https://fred.stlouisfed.org/series/CSCICP02AUM460S",
-    "https://greekreporter.com/2026/05/27/mitsotakis-mocks-tsipras-new-elas-party-greece-political-babel/",
-    "https://igamingexpert.com/regions/europe/estonia-gambling-tax-changes",
-    "https://israelpolicyforum.org/onetwenty/",
-    "https://langleyesquire.com/en/japanese-politics-updates-20260823/",
-    "https://nltimes.nl/2026/03/14/dutch-pms-centrist-d66-party-bleeding-support-move-towards-right-wing-policies",
+    "https://en.wikipedia.org/wiki/2026_Hungarian_parliamentary_election",
+    "https://en.wikipedia.org/wiki/2026_Japanese_general_election",
+    "https://en.wikipedia.org/wiki/2026_Swedish_general_election",
+    "https://en.wikipedia.org/wiki/2026_United_Kingdom_local_elections",
+    "https://en.wikipedia.org/wiki/Jonas_Gahr_St%C3%B8re",
+    "https://en.wikipedia.org/wiki/Kristen_Michal's_cabinet",
+    "https://en.wikipedia.org/wiki/One_Nation",
+    "https://en.wikipedia.org/wiki/Recep_Tayyip_Erdo%C4%9Fan",
+    "https://greekcitytimes.com/2026/09/17/poll-new-democracy-elas-tsipras-september-2026",
+    "https://greekreporter.com/2026/09/06/greek-pm-mitsotakis-elections-spring/",
+    "https://heathercoxrichardson.substack.com/p/september-26-2026",
+    "https://hungaryinsider.substack.com/p/tisza-remains-above-60-but-the-latest",
+    "https://koreaherald.com/article/10887347",
+    "https://mexiconewsdaily.com/news/sheinbaum-pledges-continued-military-support-for-sinaloa-again-blaming-us-involvement-violence/",
+    "https://mexiconewsdaily.com/politics/sheinbaum-approval-rating-68/",
+    "https://news.sbs.co.kr/english/article.do?news_id=N1008751395",
+    "https://news.un.org/en/story/2026/09/1168431",
+    "https://notesfrompoland.com/2026/07/31/the-split-in-polands-opposition-could-help-them-unseat-tusks-government-opinion/",
     "https://politpro.eu/en/austria",
-    "https://politpro.eu/en/belgium",
     "https://politpro.eu/en/czechia",
     "https://politpro.eu/en/denmark",
-    "https://politpro.eu/en/estonia",
+    "https://politpro.eu/en/estonia/election/parliament/2027",
+    "https://politpro.eu/en/finland",
+    "https://politpro.eu/en/france",
     "https://politpro.eu/en/germany",
-    "https://politpro.eu/en/greece",
-    "https://politpro.eu/en/hungary",
     "https://politpro.eu/en/italy",
     "https://politpro.eu/en/netherlands",
-    "https://politpro.eu/en/netherlands/opinion-polls/2026",
     "https://politpro.eu/en/norway",
     "https://politpro.eu/en/poland",
     "https://politpro.eu/en/portugal",
     "https://politpro.eu/en/slovakia",
     "https://politpro.eu/en/spain",
-    "https://politpro.eu/en/sweden",
-    "https://politpro.eu/en/turkey",
-    "https://poloniainstitute.net/newsletter/pi-newsletter-august-2026/",
-    "https://research.gki.hu/en/2026/08/27/gkis-economic-sentiment-index-falls-in-august-after-a-6-month-rally/",
-    "https://researchco.ca/2026/08/10/cdnpoli-aug2026/",
-    "https://stat.fi/en/publication/cmf5h1jgw3ng407ur2k1gaxbr",
-    "https://statista.com/statistics/1465673/results-elections-italy",
-    "https://statista.com/statistics/623579/consumer-confidence-in-the-uk",
-    "https://thechenabtimes.com/2026/08/31/belgium-prime-minister-to-visit-india-for-bilateral-talks-and-business-engagements/",
-    "https://thedialogue.org/analysis/why-are-mileis-approval-ratings-falling-in-argentina",
-    "https://thehill.com/homenews/administration/6051604-trump-approval-ratings-summer-midterm-elections/",
-    "https://tradingeconomics.com/belgium/consumer-confidence/news/486868",
-    "https://tradingeconomics.com/czech-republic/consumer-confidence",
-    "https://tradingeconomics.com/denmark/consumer-confidence",
-    "https://tradingeconomics.com/greece/consumer-confidence/forecast",
-    "https://tradingeconomics.com/japan/consumer-confidence",
-    "https://tradingeconomics.com/netherlands/consumer-confidence",
-    "https://tradingeconomics.com/new-zealand/consumer-confidence",
+    "https://portugaldecoded.substack.com/p/three-polls-show-ad-government-losing",
+    "https://theconversation.com/nz-election-poll-watch-minor-parties-gain-as-labour-and-national-slide-292993",
+    "https://thediplomat.com/2026/09/why-is-lee-jae-myungs-approval-rating-dropping/",
+    "https://time.com/article/2026/10/01/donald-trump-2026-interview/",
+    "https://time.news/bart-de-wever-warns-belgium-must-find-10-billion-euros-by-2029/",
+    "https://tradingeconomics.com/mexico/consumer-confidence/news/556919",
     "https://tradingeconomics.com/norway/consumer-confidence",
-    "https://tradingeconomics.com/poland/consumer-confidence",
-    "https://tradingeconomics.com/portugal/consumer-confidence",
-    "https://tradingeconomics.com/slovakia/consumer-confidence",
-    "https://tradingeconomics.com/spain/consumer-confidence",
-    "https://turkishminute.com/2026/08/13/ozels-new-party-leads-akp-by-nearly-8-points-in-metropoll-survey/",
-    "https://voiceofvienna.org/austrias-stocker-hints-at-new-austerity-amid-budget-pressures/",
-    "https://www.abc.net.au/news/2026-08-12/new-zealand-pm-christopher-luxon-confidence-vote/107027330",
-    "https://www.atlanticcouncil.org/content-series/inflection-points/a-remarkable-week-for-a-rising-turkey/",
-    "https://www.axios.com/2026/08/24/carney-trump-tariffs-us-canada-liberal-leader-support",
-    "https://www.batimes.com.ar/news/economy/mileis-magic-fades-on-argentinas-slowing-economic-recovery.phtml",
+    "https://tvpworld.com/95157323/poland-2027-election-tusk-pis-and-a-divided-right",
+    "https://ua.news/en/world/partiia-reform-estoniyi-pide-na-vibori-z-premierom-mikhalom-err-news",
+    "https://uspollingdata.com/polls/trump-approval/",
+    "https://vancouverisland.ctvnews.ca/world/article/swedens-prime-minister-kristersson-to-resign-after-left-leaning-opposition-narrowly-wins-election/",
+    "https://www.1news.co.nz/2026/09/28/poll-greens-surge-to-best-result-ever-as-national-labour-slide-further/",
+    "https://www.abc.net.au/news/2026-08-11/new-zealand-leadership-speculation-christopher-luxon/107024226",
+    "https://www.abc.net.au/news/2026-10-01/interest-rate-rise-inflation-albanese-free-advice-minns/107207464",
+    "https://www.aljazeera.com/news/2026/9/17/sweden-prime-minister-to-resign-as-left-wing-bloc-seals-narrow-election-win",
+    "https://www.aljazeera.com/news/2026/9/20/meloni-promises-to-ban-burqas-niqabs-in-italys-schools",
+    "https://www.aljazeera.com/news/2026/9/29/argentinas-milei-threatens-legal-action-over-falklands-oil-project",
+    "https://www.bizstats-dashboard.com/en/macro/indicator/consumer_confidence/",
+    "https://www.bizstats-dashboard.com/en/macro/ranking/consumer_confidence/",
     "https://www.bloomberg.com/graphics/2026-japan-election-results/",
-    "https://www.bloomberg.com/news/articles/2026-03-23/meloni-hits-an-unexpected-hurdle-on-way-to-re-election-campaign",
-    "https://www.bloomberg.com/news/articles/2026-08-04/labour-leads-reform-in-uk-poll-in-latest-sign-of-burnham-boost",
-    "https://www.bloomberg.com/news/articles/2026-08-26/sweden-poll-shows-opposition-lead-narrows-before-september-vote",
-    "https://www.bloomberg.com/news/articles/2026-08-30/merz-says-far-right-win-in-german-state-would-put-off-investors",
-    "https://www.bloomberg.com/news/newsletters/2026-08-28/election-fever-starts-to-take-hold-in-france-as-debt-woes-loom",
-    "https://www.breitbart.com/europe/2026/08/30/marine-le-pen-holds-commanding-lead-in-french-presidential-election-to-replace-macron/",
-    "https://www.brookings.edu/articles/japans-thunderbolt-election-takaichi-resets-politics-economics-and-diplomacy/",
-    "https://www.cnn.com/2026/08/26/world/live-news/iran-war-trump",
-    "https://www.ctvnews.ca/politics/",
-    "https://www.dailynorthern.com/29745/rift-puts-kristerssons-government-strategy-under-pressure/",
-    "https://www.document.news/news/2026/08/afd-gives-cdu-csu-another-cold-shower",
-    "https://www.euronews.com/2025/08/10/why-friedrich-merz-cannot-fully-celebrate-his-first-100-days-as-german-chancellor",
-    "https://www.expats.cz/czech-news/article/czech-news-in-brief-for-august-25-2026-tuesday-top-morning-headlines",
-    "https://www.fx.co/en/forex-news/3113995",
-    "https://www.fx.co/en/forex-news/3122915",
-    "https://www.haaretz.com/israel-news/elections/2026-08-26/ty-article/poll-likuds-decline-continues-new-right-wing-party-fails-to-cross-threshold/000001a0-3f77-d1ec-a7ec-7fff54df0000",
-    "https://www.helsinkitimes.fi/finland/finland-news/politics/29122-finland-plans-12-9bn-deficit-in-2027-budget.html",
-    "https://www.helsinkitimes.fi/finland/finland-news/politics/29130-finns-party-reaches-highest-support-since-2024-yle-poll-shows.html",
-    "https://www.helsinkitimes.fi/finland/finland-news/politics/29174-hs-poll-national-coalition-support-falls-to-five-year-low.html",
-    "https://www.ipsos.com/en-ca/consumer-confidence-canada-monthly-update",
-    "https://www.ipsos.com/en/ipsos-consumer-confidence-august-2026",
-    "https://www.istat.it/en/press-release/consumer-and-business-confidence-august-2026/",
-    "https://www.koreaherald.com/article/10849421",
-    "https://www.koreajoongangdaily.com/business/inflation-stocks-dent-consumer-confidence/12841574",
-    "https://www.koreajoongangdaily.com/korea/lees-approval-rating-sinks-to-new-low-poll/12839440",
-    "https://www.kyivpost.com/post/81902",
-    "https://www.lifeinnorway.net/norway-election-2025/",
-    "https://www.oecd.org/en/publications/oecd-economic-surveys-portugal-2026_025b3445-en.html",
-    "https://www.pbs.org/newshour/tag/keir-starmer",
-    "https://www.pewresearch.com/short-reads/2026/07/16/mexicans-view-president-claudia-sheinbaum-favorably-but-less-so-than-in-2025/",
-    "https://www.pewresearch.org/short-reads/2026/08/06/trumps-job-approval-rating-is-low-by-historical-standards/",
+    "https://www.bloomberg.com/news/articles/2026-09-04/greek-premier-prepares-economic-support-plan-as-election-nears",
+    "https://www.bloomberg.com/news/articles/2026-09-08/portugal-government-survives-far-right-chega-no-confidence-vote",
+    "https://www.bloomberg.com/news/articles/2026-09-21/merz-fights-for-survival-after-record-german-election-defeat",
+    "https://www.bloomberg.com/news/articles/2026-09-27/slovakia-s-fico-warns-of-snap-vote-as-coalition-majority-at-risk",
+    "https://www.brusselstimes.com/politics",
+    "https://www.byteseu.com/2404777/",
+    "https://www.ceicdata.com/en/indicator/austria/consumer-confidence-net-balance",
+    "https://www.cnbc.com/2026/09/17/carney-canada-eu-associate-member.html",
+    "https://www.consilium.europa.eu/en/press/press-releases/2026/09/17/press-statement-by-president-costa-following-the-meeting-with-ireland-s-taoiseach-micheal-martin/",
+    "https://www.cp24.com/news/canada/2026/09/18/carney-says-canada-is-powerful-and-confident-ahead-of-fall-sitting/",
+    "https://www.dailysabah.com/business/economy/consumer-confidence-in-turkiye-hits-over-8-year-high",
+    "https://www.duvarenglish.com/erdogans-job-approval-rating-down-to-41-percent-poll-shows-news-59099",
+    "https://www.euronews.com/2026/09/28/french-senate-election-national-rally-secures-group-france-unbowed-wins-first-seat",
+    "https://www.euronews.com/my-europe/2026/09/17/tusk-intelligence-sees-russian-plan-for-drone-strikes-on-poland-allies",
+    "https://www.fx.co/en/forex-news/3178801",
+    "https://www.fx.co/en/forex-news/3192090",
+    "https://www.helsinkitimes.fi/finland/finland-news/politics/29219-orpo-government-starts-final-budget-talks-with-1-billion-in-savings.html",
+    "https://www.indexbox.io/blog/dutch-consumer-confidence-edges-up-to-33-in-september-2026/",
+    "https://www.instaforex.com/forex-news/3192824",
+    "https://www.investing.com/news/economic-indicators/german-consumer-confidence-slumps-asenergy-costs-bite-4916659",
+    "https://www.investing.com/news/economic-indicators/italy-business-and-consumer-confidence-falls-in-september-4924315",
+    "https://www.investing.com/news/economic-indicators/new-zealand-consumer-confidence-improves-in-september-survey-shows-4256698",
+    "https://www.ipsos.com/en/ipsos-consumer-confidence-september-2026",
+    "https://www.irishtimes.com/politics/2026/09/24/poll-indicates-irish-political-landscape-continuing-to-fragment/",
+    "https://www.jpost.com/israel-election-2026/article-909918",
+    "https://www.kjzz.org/fronteras-desk/2026-09-18/sheinbaum-says-she-and-trump-are-making-trade-advancements-after-call",
+    "https://www.koreaherald.com/article/10885801",
+    "https://www.morningstar.com/news/pr-newswire/20260929ny59176/us-consumer-confidence-fell-in-september",
+    "https://www.newsmax.com/world/globaltalk/france-president-emmanuel-macron/2026/09/30/id/1271206/",
+    "https://www.newsquawk.com/headlines/swedish-consumer-confidence-sep-1022-prev-984",
+    "https://www.nordiskpost.com/2026/09/18/mette-frederiksen-stay-next-election/",
+    "https://www.poliwave.com/ca/fed/polls",
     "https://www.pollcheck.co.uk/gb-polls",
-    "https://www.realinstitutoelcano.org/en/commentaries/spain-moves-to-the-right-following-four-regional-elections/",
-    "https://www.regjeringen.no/en/whats-new/news-and-press-releases/id2006120/",
-    "https://www.riotimesonline.com/mexico-dual-nationality-reform-sheinbaum-2026/",
-    "https://www.roymorgan.com/findings/10307-federal-voting-intention-august-10-2026",
-    "https://www.roymorgan.com/findings/10321-federal-voting-intention-august-24-2026",
-    "https://www.roymorgan.com/findings/10321-nz-national-voting-intention-august-2026",
-    "https://www.shelflife.ie/irish-consumer-confidence-remains-fragile/",
-    "https://www.statista.com/statistics/1546035/irish-election-vote-share/",
-    "https://www.theglobaleconomy.com/Austria/consumer_confidence_survey/",
-    "https://www.theglobaleconomy.com/Estonia/consumer_confidence_survey/",
+    "https://www.riotimesonline.com/argentina-milei-1000-days-polls-approval-2026/",
+    "https://www.roymorgan.com/findings/10363-federal-voting-intention-september-29-2026",
+    "https://www.rte.ie/news/business/2026/0929/1593305-consumer-sentiment/",
     "https://www.theglobaleconomy.com/Israel/consumer_confidence_survey/",
-    "https://www.thejournal.ie/sinn-fein-and-fine-gael-level-in-latest-poll-as-fianna-fail-fall-to-two-year-low-7119741-Aug2026/",
-    "https://www.theolivepress.es/spain-news/2026/08/30/spain-politics-pedro-sanchez-government-ceuta-budget/",
-    "https://www.timesofisrael.com/topic/2026-israeli-elections/",
-    "https://www.tradingview.com/news/te_news:576912:0-argentina-consumer-confidence-declines-in-august/",
-    "https://www.upi.com/Top_News/World-News/2026/08/24/latam-argentina-Milei-reelection-chances/6211787589884/",
-    "https://www.usnews.com/news/world/articles/2026-08-24/mexico-president-says-sinaloa-governors-brief-return-to-office-was-not-appropriate",
-    "https://www.yahoo.com/news/articles/french-pm-faces-backlash-over-155101037.html"
+    "https://www.thejournal.ie/sunday-independent-ireland-thinks-poll-sinn-fein-7154202-Sep2026/",
+    "https://www.thelocal.dk/20260921/denmarks-liberals-see-record-low-support-in-new-poll",
+    "https://www.thenationalnews.com/news/2026/09/30/macron-faces-pushback-over-plan-to-send-soldiers-and-defence-systems-to-saudi-arabia/",
+    "https://www.thenationalnews.com/news/europe/2026/09/04/giorgia-meloni-congratulated-on-becoming-modern-italys-longest-serving-leader/",
+    "https://www.theolivepress.es/spain-news/2026/09/28/spains-pm-sanchez-promises-new-housing-law-as-protestors-rally-in-madrid-against-eviction-of-87-year-old-woman/",
+    "https://www.theparliamentmagazine.eu/news/article/rob-jettens-first-year-in-power",
+    "https://www.thetrading.tools/consumer-confidence",
+    "https://www.timesofisrael.com/liveblog-september-29-2026/",
+    "https://www.turkishminute.com/2026/09/18/turkeys-justice-minister-says-election-will-be-held-in-2028-to-re-elect-erdogan/",
+    "https://www.usnews.com/news/world/articles/2026-09-24/poverty-rate-tests-argentinas-milei-ahead-of-election",
+    "https://www.usnews.com/news/world/articles/2026-09-29/czechs-would-be-ready-to-respond-to-attack-on-baltics-prime-minister-babis-says",
+    "https://www.usnews.com/news/world/articles/2026-09-30/slovak-pm-ficos-party-calls-on-coalition-to-end-disputes-as-government-frays",
+    "https://www.washingtonpost.com/world/2026/09/28/hungary-prime-minister-orban-immunity-lifted/6d5956c0-bb19-11f1-81fc-9b76f8343b6c_story.html",
+    "https://www.washingtonpost.com/world/2026/09/29/czech-government-babis-noconfidence-vote/d224f138-bc20-11f1-81fc-9b76f8343b6c_story.html",
+    "https://www.washingtontimes.com/news/2026/sep/17/japans-hawkish-takaichi-flexes-domestic-political-muscle-amid/",
+    "https://ycharts.com/indicators/spain_consumer_confidence_indicator",
+    "https://yougov.com/en-gb/articles/55640-voting-intention-27-28-september-2026-ref-25-lab-24-con-19-ld-12-grn-11"
   ]
 }
