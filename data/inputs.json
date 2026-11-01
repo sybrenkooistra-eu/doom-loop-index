@@ -1,5 +1,5 @@
 {
-  "run_timestamp": "2026-10-01T15:14:30.972727+00:00",
+  "run_timestamp": "2026-11-01T14:50:38.868870+00:00",
   "leaders": {
     "starmer": {
       "name": "Keir Starmer",
@@ -14,8 +14,8 @@
       "far_right_party": "Reform UK",
       "tenure": {
         "took_office": "2024-07-05",
-        "days_in_office": 818,
-        "years_in_office": 2.24
+        "days_in_office": 849,
+        "years_in_office": 2.32
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.39,
@@ -42,8 +42,8 @@
       "far_right_party": "AfD",
       "tenure": {
         "took_office": "2025-05-06",
-        "days_in_office": 513,
-        "years_in_office": 1.4
+        "days_in_office": 544,
+        "years_in_office": 1.49
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.24,
@@ -67,8 +67,8 @@
       "far_right_party": "National Rally",
       "tenure": {
         "took_office": "2017-05-14",
-        "days_in_office": 3427,
-        "years_in_office": 9.38
+        "days_in_office": 3458,
+        "years_in_office": 9.47
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.84,
@@ -77,7 +77,7 @@
         "inflation_yoy_pct": 0.94,
         "inflation_data_year": 2025,
         "inflation_prev_year_pct": 2.0,
-        "unemployment_pct": 7.54,
+        "unemployment_pct": null,
         "data_year": 2025
       }
     },
@@ -95,16 +95,16 @@
       "far_right_party": "Vox",
       "tenure": {
         "took_office": "2018-06-02",
-        "days_in_office": 3043,
-        "years_in_office": 8.33
+        "days_in_office": 3074,
+        "years_in_office": 8.42
       },
       "macro": {
         "gdp_growth_yoy_pct": 2.82,
         "gdp_growth_data_year": 2025,
         "gdp_growth_prev_year_pct": 3.46,
-        "inflation_yoy_pct": 2.7,
+        "inflation_yoy_pct": 2.67,
         "inflation_data_year": 2025,
-        "inflation_prev_year_pct": 2.75,
+        "inflation_prev_year_pct": 2.77,
         "unemployment_pct": 10.38,
         "data_year": 2025
       }
@@ -124,8 +124,8 @@
       "far_right_party": "Danish People's Party",
       "tenure": {
         "took_office": "2019-06-27",
-        "days_in_office": 2653,
-        "years_in_office": 7.26
+        "days_in_office": 2684,
+        "years_in_office": 7.35
       },
       "macro": {
         "gdp_growth_yoy_pct": 2.93,
@@ -133,7 +133,7 @@
         "gdp_growth_prev_year_pct": 3.48,
         "inflation_yoy_pct": 1.89,
         "inflation_data_year": 2025,
-        "inflation_prev_year_pct": 1.37,
+        "inflation_prev_year_pct": 1.38,
         "unemployment_pct": 5.53,
         "data_year": 2025
       }
@@ -151,8 +151,8 @@
       "far_right_party": "One Nation",
       "tenure": {
         "took_office": "2022-05-23",
-        "days_in_office": 1592,
-        "years_in_office": 4.36
+        "days_in_office": 1623,
+        "years_in_office": 4.44
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.35,
@@ -179,8 +179,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2025-01-23",
-        "days_in_office": 616,
-        "years_in_office": 1.69
+        "days_in_office": 647,
+        "years_in_office": 1.77
       },
       "macro": {
         "gdp_growth_yoy_pct": 12.34,
@@ -209,16 +209,16 @@
       "far_right_party": "PVV",
       "tenure": {
         "took_office": "2026-02-23",
-        "days_in_office": 220,
-        "years_in_office": 0.6
+        "days_in_office": 251,
+        "years_in_office": 0.69
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.78,
         "gdp_growth_data_year": 2025,
         "gdp_growth_prev_year_pct": 1.07,
-        "inflation_yoy_pct": 3.26,
-        "inflation_data_year": 2025,
-        "inflation_prev_year_pct": 3.35,
+        "inflation_yoy_pct": null,
+        "inflation_prev_year_pct": null,
+        "inflation_data_year": null,
         "unemployment_pct": 3.87,
         "data_year": 2025
       }
@@ -237,8 +237,8 @@
       "far_right_party": "Chega",
       "tenure": {
         "took_office": "2024-04-02",
-        "days_in_office": 912,
-        "years_in_office": 2.5
+        "days_in_office": 943,
+        "years_in_office": 2.58
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.86,
@@ -264,16 +264,16 @@
       "far_right_party": "Progress Party",
       "tenure": {
         "took_office": "2021-10-14",
-        "days_in_office": 1813,
-        "years_in_office": 4.96
+        "days_in_office": 1844,
+        "years_in_office": 5.05
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.09,
         "gdp_growth_data_year": 2025,
         "gdp_growth_prev_year_pct": 1.42,
-        "inflation_yoy_pct": 3.06,
+        "inflation_yoy_pct": 3.04,
         "inflation_data_year": 2025,
-        "inflation_prev_year_pct": 3.15,
+        "inflation_prev_year_pct": 3.18,
         "unemployment_pct": 4.64,
         "data_year": 2025
       }
@@ -292,8 +292,8 @@
       "far_right_party": "Sanseito",
       "tenure": {
         "took_office": "2025-10-21",
-        "days_in_office": 345,
-        "years_in_office": 0.94
+        "days_in_office": 376,
+        "years_in_office": 1.03
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.19,
@@ -321,8 +321,8 @@
       "far_right_party": "EKRE",
       "tenure": {
         "took_office": "2024-07-23",
-        "days_in_office": 800,
-        "years_in_office": 2.19
+        "days_in_office": 831,
+        "years_in_office": 2.28
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.58,
@@ -350,8 +350,8 @@
       "far_right_party": "Sweden Democrats",
       "tenure": {
         "took_office": "2022-10-18",
-        "days_in_office": 1444,
-        "years_in_office": 3.95
+        "days_in_office": 1475,
+        "years_in_office": 4.04
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.54,
@@ -380,16 +380,16 @@
       "far_right_party": "Finns Party",
       "tenure": {
         "took_office": "2023-06-20",
-        "days_in_office": 1199,
-        "years_in_office": 3.28
+        "days_in_office": 1230,
+        "years_in_office": 3.37
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.17,
         "gdp_growth_data_year": 2025,
         "gdp_growth_prev_year_pct": 0.37,
-        "inflation_yoy_pct": 0.34,
+        "inflation_yoy_pct": 0.33,
         "inflation_data_year": 2025,
-        "inflation_prev_year_pct": 1.57,
+        "inflation_prev_year_pct": 1.58,
         "unemployment_pct": 9.46,
         "data_year": 2025
       }
@@ -407,8 +407,8 @@
       "far_right_party": "Greek Solution",
       "tenure": {
         "took_office": "2019-07-08",
-        "days_in_office": 2642,
-        "years_in_office": 7.23
+        "days_in_office": 2673,
+        "years_in_office": 7.32
       },
       "macro": {
         "gdp_growth_yoy_pct": 2.07,
@@ -436,8 +436,8 @@
       "far_right_party": "FPÖ",
       "tenure": {
         "took_office": "2025-03-03",
-        "days_in_office": 577,
-        "years_in_office": 1.58
+        "days_in_office": 608,
+        "years_in_office": 1.66
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.62,
@@ -467,8 +467,8 @@
       "far_right_party": "Vlaams Belang",
       "tenure": {
         "took_office": "2025-02-03",
-        "days_in_office": 605,
-        "years_in_office": 1.66
+        "days_in_office": 636,
+        "years_in_office": 1.74
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.98,
@@ -496,8 +496,8 @@
       "far_right_party": "NZ First",
       "tenure": {
         "took_office": "2023-11-27",
-        "days_in_office": 1039,
-        "years_in_office": 2.84
+        "days_in_office": 1070,
+        "years_in_office": 2.93
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.46,
@@ -525,8 +525,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2022-10-22",
-        "days_in_office": 1440,
-        "years_in_office": 3.94
+        "days_in_office": 1471,
+        "years_in_office": 4.03
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.54,
@@ -554,8 +554,8 @@
       "far_right_party": "SPD",
       "tenure": {
         "took_office": "2025-12-09",
-        "days_in_office": 296,
-        "years_in_office": 0.81
+        "days_in_office": 327,
+        "years_in_office": 0.9
       },
       "macro": {
         "gdp_growth_yoy_pct": 2.58,
@@ -579,8 +579,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2025-01-20",
-        "days_in_office": 619,
-        "years_in_office": 1.69
+        "days_in_office": 650,
+        "years_in_office": 1.78
       },
       "macro": {
         "gdp_growth_yoy_pct": 2.16,
@@ -606,8 +606,8 @@
       "far_right_party": "Mi Hazánk",
       "tenure": {
         "took_office": "2026-05-09",
-        "days_in_office": 145,
-        "years_in_office": 0.4
+        "days_in_office": 176,
+        "years_in_office": 0.48
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.51,
@@ -635,8 +635,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2023-10-25",
-        "days_in_office": 1072,
-        "years_in_office": 2.93
+        "days_in_office": 1103,
+        "years_in_office": 3.02
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.81,
@@ -660,8 +660,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2023-12-10",
-        "days_in_office": 1026,
-        "years_in_office": 2.81
+        "days_in_office": 1057,
+        "years_in_office": 2.89
       },
       "macro": {
         "gdp_growth_yoy_pct": 4.37,
@@ -692,8 +692,8 @@
       "far_right_party": "Otzma Yehudit",
       "tenure": {
         "took_office": "2022-12-29",
-        "days_in_office": 1372,
-        "years_in_office": 3.76
+        "days_in_office": 1403,
+        "years_in_office": 3.84
       },
       "macro": {
         "gdp_growth_yoy_pct": 2.93,
@@ -717,8 +717,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2014-08-28",
-        "days_in_office": 4417,
-        "years_in_office": 12.09
+        "days_in_office": 4448,
+        "years_in_office": 12.18
       },
       "macro": {
         "gdp_growth_yoy_pct": 3.6,
@@ -746,8 +746,8 @@
       "far_right_party": "Confederation",
       "tenure": {
         "took_office": "2023-12-13",
-        "days_in_office": 1023,
-        "years_in_office": 2.8
+        "days_in_office": 1054,
+        "years_in_office": 2.89
       },
       "macro": {
         "gdp_growth_yoy_pct": 3.57,
@@ -773,8 +773,8 @@
       "far_right_party": "People's Party of Canada",
       "tenure": {
         "took_office": "2025-03-14",
-        "days_in_office": 566,
-        "years_in_office": 1.55
+        "days_in_office": 597,
+        "years_in_office": 1.63
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.74,
@@ -798,8 +798,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2025-06-04",
-        "days_in_office": 484,
-        "years_in_office": 1.33
+        "days_in_office": 515,
+        "years_in_office": 1.41
       },
       "macro": {
         "gdp_growth_yoy_pct": 1.01,
@@ -823,8 +823,8 @@
       "far_right_party": null,
       "tenure": {
         "took_office": "2024-10-01",
-        "days_in_office": 730,
-        "years_in_office": 2.0
+        "days_in_office": 761,
+        "years_in_office": 2.08
       },
       "macro": {
         "gdp_growth_yoy_pct": 0.56,
