@@ -1,0 +1,129 @@
+{
+  "run_timestamp": "2026-12-02T05:33:27.969670+00:00",
+  "week_label": "2026-W49",
+  "model": "claude-sonnet-4-5",
+  "leaders": {},
+  "errors": [
+    {
+      "id": "starmer",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcMW2DWGxwwv7svWsrco'}"
+    },
+    {
+      "id": "merz",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcMZNz1Y9gxzDpevkVnW'}"
+    },
+    {
+      "id": "macron",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcMcjbpepMt93xB8dR7D'}"
+    },
+    {
+      "id": "sanchez",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcMg6QoZjX8tmHbEUV5t'}"
+    },
+    {
+      "id": "frederiksen",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcMjTKUuANVFnjBMY5xi'}"
+    },
+    {
+      "id": "albanese",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcMnozXW9waRaNKBqUa2'}"
+    },
+    {
+      "id": "martin",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcMrAvh6U6o6R7LWjXQw'}"
+    },
+    {
+      "id": "jetten",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcMuXoPetbXPMY7EjXCc'}"
+    },
+    {
+      "id": "montenegro",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcMxtXeoWkmVwXdLDroG'}"
+    },
+    {
+      "id": "store",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcN2FMs6SLvfSJyZrv55'}"
+    },
+    {
+      "id": "takaichi",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcN5cBqK4NjYksBN8jAa'}"
+    },
+    {
+      "id": "michal",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcN8y2YtsKtawusQecr4'}"
+    },
+    {
+      "id": "kristersson",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcNCLCrbArJgzy8LEfnX'}"
+    },
+    {
+      "id": "orpo",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcNFgtPmMEnCFDkjDpV6'}"
+    },
+    {
+      "id": "mitsotakis",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcNK3UUEjLAroGSQLgrV'}"
+    },
+    {
+      "id": "stocker",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcNNQCF5rsLd3rxgbpEf'}"
+    },
+    {
+      "id": "dewever",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcNRkwzTLHVTjEpRDsGC'}"
+    },
+    {
+      "id": "luxon",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcNV7kUqiwyuN36y32Tb'}"
+    },
+    {
+      "id": "meloni",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcNYUoLaLLCXoQvMeAB8'}"
+    },
+    {
+      "id": "babis",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcNbqUdtU2qop3DuVm19'}"
+    },
+    {
+      "id": "trump",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcNfC6SSwh7Zs5F9tGMe'}"
+    },
+    {
+      "id": "magyar",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcNiYtw15rDJEbCjXPVJ'}"
+    },
+    {
+      "id": "fico",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcNmufRyoubfdazgPShY'}"
+    },
+    {
+      "id": "milei",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcNqGtCrx9A1KgNUDy2G'}"
+    },
+    {
+      "id": "netanyahu",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcNtdoPFr84gJnVhFCav'}"
+    },
+    {
+      "id": "erdogan",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcNwzfqVZyUtBuieqsnW'}"
+    },
+    {
+      "id": "tusk",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcP1MGf5qsgu6zB4Zknj'}"
+    },
+    {
+      "id": "carney",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcP4i4QCybPm8zFTXqYa'}"
+    },
+    {
+      "id": "lee",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcP84rPJE6SM8wNsiFfZ'}"
+    },
+    {
+      "id": "sheinbaum",
+      "error": "API error: Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations'}, 'request_id': 'req_011ChcPBRb9VJLXi8miwE2tm'}"
+    }
+  ],
+  "all_sources": []
+}
